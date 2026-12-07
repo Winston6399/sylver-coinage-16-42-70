@@ -1,0 +1,59 @@
+{
+  "summary": {
+    "half": 621397945699990283389697790,
+    "halves": 11109,
+    "states": 114659038,
+    "bytes": 4503152672,
+    "reused_profiles": 61702313,
+    "through": 645,
+    "least_odd_win": null,
+    "seconds": 2010.38
+  },
+  "first_hits": [
+    {
+      "even_move": 162,
+      "first_odd": 137,
+      "through": 137
+    },
+    {
+      "even_move": 178,
+      "first_odd": 139,
+      "through": 139
+    },
+    {
+      "even_move": 94,
+      "first_odd": 189,
+      "through": 189
+    },
+    {
+      "even_move": 106,
+      "first_odd": 199,
+      "through": 199
+    },
+    {
+      "even_move": 98,
+      "first_odd": 261,
+      "through": 261
+    },
+    {
+      "even_move": 138,
+      "first_odd": 271,
+      "through": 271
+    },
+    {
+      "even_move": 110,
+      "first_odd": 277,
+      "through": 277
+    },
+    {
+      "even_move": 146,
+      "first_odd": 317,
+      "through": 317
+    },
+    {
+      "even_move": 92,
+      "first_odd": 645,
+      "through": 645
+    }
+  ]
+}

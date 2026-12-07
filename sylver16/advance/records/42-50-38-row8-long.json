@@ -1,0 +1,19 @@
+{
+  "coins": [
+    16,
+    38,
+    42,
+    50,
+    8
+  ],
+  "winning_odd": [],
+  "winning_even": [
+    14
+  ],
+  "unknown_even": [],
+  "unknown_odd_through_limit": [],
+  "checked_through": 32769,
+  "odd_cutoff": null,
+  "odd_reason": null,
+  "complete": false
+}

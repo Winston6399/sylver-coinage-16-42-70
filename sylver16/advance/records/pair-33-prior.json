@@ -1,0 +1,1436 @@
+{
+ "2": [
+  "N",
+  "N",
+  null,
+  "N"
+ ],
+ "3": [
+  null,
+  null,
+  "N",
+  "N"
+ ],
+ "4": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "5": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "6": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "7": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "8": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "9": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "10": [
+  "N",
+  "N",
+  null,
+  "N"
+ ],
+ "11": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "12": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "13": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "14": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "15": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "17": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "18": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "19": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "20": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "21": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "22": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "23": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "24": [
+  null,
+  null,
+  null,
+  "N"
+ ],
+ "25": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "26": [
+  "N",
+  "N",
+  null,
+  null
+ ],
+ "27": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "28": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "29": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "30": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "31": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "34": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "35": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "36": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "37": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "38": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "39": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "40": [
+  null,
+  null,
+  "N",
+  null
+ ],
+ "41": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "42": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "43": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "44": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "45": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "46": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "47": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "50": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "51": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "52": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "53": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "54": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "55": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "56": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "57": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "58": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "59": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "60": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "61": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "62": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "63": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "67": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "68": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "69": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "70": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "71": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "72": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "73": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "74": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "75": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "76": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "77": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "78": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "79": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "83": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "84": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "85": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "86": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "87": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "88": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "89": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "90": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "91": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "92": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "93": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "94": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "95": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "100": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "101": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "102": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "103": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "104": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "105": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "106": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "107": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "108": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "109": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "110": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "111": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "116": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "117": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "118": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "119": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "120": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "121": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "122": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "123": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "124": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "125": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "126": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "127": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "133": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "134": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "135": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "136": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "137": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "138": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "139": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "140": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "141": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "142": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "143": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "149": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "150": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "151": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "152": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "153": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "154": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "155": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "156": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "157": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "158": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "159": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "166": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "167": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "168": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "169": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "170": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "171": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "172": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "173": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "174": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "175": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "182": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "183": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "184": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "185": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "186": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "187": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "188": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "189": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "190": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "191": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "199": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "200": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "201": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "202": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "203": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "204": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "205": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "206": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "207": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "215": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "216": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "217": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "218": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "219": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "220": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "221": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "222": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "223": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "232": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "233": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "234": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "235": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "236": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "237": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "238": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "239": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "248": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "249": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "250": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "251": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "252": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "253": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "254": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "255": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "265": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "266": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "267": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "268": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "269": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "270": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "271": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "281": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "282": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "283": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "284": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "285": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "286": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "287": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "298": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "299": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "300": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "301": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "302": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "303": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "314": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "315": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "316": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "317": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "318": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "319": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "331": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "332": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "333": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "334": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "335": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "347": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "348": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "349": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "350": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "351": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "364": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "365": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "366": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "367": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "380": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "381": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "382": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "383": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "397": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "398": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "399": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "413": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "414": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "415": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "430": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "431": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "446": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "447": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "463": [
+  null,
+  null,
+  null,
+  null
+ ],
+ "479": [
+  null,
+  null,
+  null,
+  null
+ ]
+}

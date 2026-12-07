@@ -1,0 +1,230 @@
+{
+  "coins": [
+    16,
+    42,
+    70
+  ],
+  "F": 97,
+  "genus": 49,
+  "rows": {
+    "3": {
+      "outcome": "N",
+      "winning": [
+        2
+      ],
+      "unknown": [],
+      "legal": 14
+    },
+    "5": {
+      "outcome": "N",
+      "winning": [
+        18
+      ],
+      "unknown": [],
+      "legal": 29
+    },
+    "7": {
+      "outcome": "N",
+      "winning": [
+        6,
+        15
+      ],
+      "unknown": [],
+      "legal": 44
+    },
+    "9": {
+      "outcome": "N",
+      "winning": [
+        10,
+        31
+      ],
+      "unknown": [],
+      "legal": 41
+    },
+    "11": {
+      "outcome": "N",
+      "winning": [
+        34,
+        41,
+        47
+      ],
+      "unknown": [],
+      "legal": 54
+    },
+    "13": {
+      "outcome": "N",
+      "winning": [
+        53,
+        89
+      ],
+      "unknown": [],
+      "legal": 73
+    },
+    "15": {
+      "outcome": "N",
+      "winning": [
+        7
+      ],
+      "unknown": [],
+      "legal": 58
+    },
+    "17": {
+      "outcome": "N",
+      "winning": [
+        31,
+        54
+      ],
+      "unknown": [],
+      "legal": 63
+    },
+    "19": {
+      "outcome": "N",
+      "winning": [
+        101
+      ],
+      "unknown": [],
+      "legal": 80
+    },
+    "23": {
+      "outcome": "N",
+      "winning": [
+        51
+      ],
+      "unknown": [],
+      "legal": 72
+    },
+    "25": {
+      "outcome": "N",
+      "winning": [
+        20,
+        28
+      ],
+      "unknown": [],
+      "legal": 77
+    },
+    "27": {
+      "outcome": "N",
+      "winning": [
+        56
+      ],
+      "unknown": [],
+      "legal": 98
+    },
+    "31": {
+      "outcome": "N",
+      "winning": [
+        9,
+        17
+      ],
+      "unknown": [],
+      "legal": 86
+    },
+    "33": {
+      "outcome": "N",
+      "winning": [
+        55
+      ],
+      "unknown": [],
+      "legal": 87
+    },
+    "39": {
+      "outcome": "N",
+      "winning": [
+        104,
+        121
+      ],
+      "unknown": [],
+      "legal": 98
+    },
+    "41": {
+      "outcome": "N",
+      "winning": [
+        11
+      ],
+      "unknown": [],
+      "legal": 97
+    },
+    "47": {
+      "outcome": "N",
+      "winning": [
+        11
+      ],
+      "unknown": [],
+      "legal": 108
+    },
+    "49": {
+      "outcome": "N",
+      "winning": [
+        169
+      ],
+      "unknown": [],
+      "legal": 107
+    },
+    "55": {
+      "outcome": "N",
+      "winning": [
+        33,
+        111
+      ],
+      "unknown": [],
+      "legal": 118
+    },
+    "57": {
+      "outcome": "N",
+      "winning": [
+        135,
+        145
+      ],
+      "unknown": [],
+      "legal": 113
+    },
+    "65": {
+      "outcome": "N",
+      "winning": [
+        127,
+        153
+      ],
+      "unknown": [],
+      "legal": 119
+    },
+    "73": {
+      "outcome": "N",
+      "winning": [
+        77,
+        81
+      ],
+      "unknown": [],
+      "legal": 125
+    },
+    "81": {
+      "outcome": "N",
+      "winning": [
+        59,
+        73,
+        79,
+        85,
+        152
+      ],
+      "unknown": [],
+      "legal": 131
+    },
+    "89": {
+      "outcome": "N",
+      "winning": [
+        13,
+        85
+      ],
+      "unknown": [],
+      "legal": 137
+    },
+    "97": {
+      "outcome": "N",
+      "winning": [
+        44,
+        52
+      ],
+      "unknown": [],
+      "legal": 143
+    }
+  }
+}

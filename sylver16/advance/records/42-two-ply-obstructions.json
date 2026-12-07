@@ -1,0 +1,41 @@
+{
+  "123": {
+    "variables": 9577,
+    "clauses": 367277,
+    "satisfiable": true,
+    "least_choices": 1,
+    "shortest_moves": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "131": {
+    "variables": 10121,
+    "clauses": 402527,
+    "satisfiable": true,
+    "least_choices": 1,
+    "shortest_moves": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "139": {
+    "variables": 10675,
+    "clauses": 439444,
+    "satisfiable": true,
+    "least_choices": 1,
+    "shortest_moves": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "half": 76002357988579866509054,
+  "halves": 6984,
+  "states": 78141398,
+  "bytes": 2816538382,
+  "reused_profiles": 27082000,
+  "through": 267,
+  "least_odd_win": 267,
+  "seconds": 4628.27,
+  "odd_wins": [
+    267
+  ],
+  "origin": "stopped on first winning odd"
+}

@@ -1,0 +1,15 @@
+{
+  "base": [
+    16,
+    38,
+    62
+  ],
+  "cache": null,
+  "frozen": null,
+  "scan_N": false,
+  "indexed_P": false,
+  "one_step_public": [
+    26
+  ],
+  "verified_new_move": 50
+}

@@ -1,0 +1,155 @@
+[
+  {
+    "second": 38,
+    "third": 77,
+    "fourth": 34,
+    "key": [
+      16,
+      34,
+      38,
+      77
+    ],
+    "public_parent": "?",
+    "public_target": "?",
+    "october_residual": true
+  },
+  {
+    "second": 54,
+    "third": 61,
+    "fourth": 8,
+    "key": [
+      8,
+      54,
+      61
+    ],
+    "public_parent": "?",
+    "public_target": "?",
+    "october_residual": true
+  },
+  {
+    "second": 70,
+    "third": 143,
+    "fourth": 26,
+    "key": [
+      16,
+      26,
+      70,
+      143
+    ],
+    "public_parent": "?",
+    "public_target": "?",
+    "october_residual": true
+  },
+  {
+    "second": 78,
+    "third": 145,
+    "fourth": 22,
+    "key": [
+      16,
+      22,
+      78,
+      145
+    ],
+    "public_parent": "?",
+    "public_target": "?",
+    "october_residual": true
+  },
+  {
+    "second": 98,
+    "third": 45,
+    "fourth": 12,
+    "key": [
+      12,
+      16,
+      45,
+      98
+    ],
+    "public_parent": "?",
+    "public_target": "?",
+    "october_residual": true
+  },
+  {
+    "second": 102,
+    "third": 133,
+    "fourth": 26,
+    "key": [
+      16,
+      26,
+      102,
+      133
+    ],
+    "public_parent": "?",
+    "public_target": "?",
+    "october_residual": true
+  },
+  {
+    "second": 106,
+    "third": 43,
+    "fourth": 12,
+    "key": [
+      12,
+      16,
+      43,
+      106
+    ],
+    "public_parent": "?",
+    "public_target": "?",
+    "october_residual": true
+  },
+  {
+    "second": 122,
+    "third": 105,
+    "fourth": 22,
+    "key": [
+      16,
+      22,
+      105,
+      122
+    ],
+    "public_parent": "?",
+    "public_target": "?",
+    "october_residual": true
+  },
+  {
+    "second": 122,
+    "third": 195,
+    "fourth": 22,
+    "key": [
+      16,
+      22,
+      122,
+      195
+    ],
+    "public_parent": "?",
+    "public_target": "?",
+    "october_residual": true
+  },
+  {
+    "second": 138,
+    "third": 75,
+    "fourth": 22,
+    "key": [
+      16,
+      22,
+      75,
+      138
+    ],
+    "public_parent": "?",
+    "public_target": "?",
+    "october_residual": true
+  },
+  {
+    "second": 166,
+    "third": 125,
+    "fourth": 26,
+    "key": [
+      16,
+      26,
+      125,
+      166
+    ],
+    "public_parent": "?",
+    "public_target": "?",
+    "october_residual": true
+  }
+]

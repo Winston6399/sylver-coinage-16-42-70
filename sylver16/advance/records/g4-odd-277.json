@@ -1,0 +1,13 @@
+{
+  "half": 143635159628542,
+  "halves": 413,
+  "states": 157653,
+  "bytes": 5040960,
+  "through": 277,
+  "least_odd_win": 277,
+  "odd_wins": [
+    277
+  ],
+  "odd_cutoff": 371,
+  "complete_odd": false
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "coins": [
+      16,
+      38,
+      42,
+      50
+    ],
+    "public_index": "?",
+    "cache": null,
+    "frozen": null,
+    "listed_P": false,
+    "scan_P": false,
+    "scan_N": false
+  },
+  {
+    "coins": [
+      16,
+      42,
+      50
+    ],
+    "public_index": "?",
+    "cache": null,
+    "frozen": null,
+    "listed_P": false,
+    "scan_P": false,
+    "scan_N": false
+  },
+  {
+    "coins": [
+      16,
+      38,
+      42
+    ],
+    "public_index": "?",
+    "cache": null,
+    "frozen": null,
+    "listed_P": false,
+    "scan_P": false,
+    "scan_N": false
+  },
+  {
+    "coins": [
+      16,
+      38,
+      50
+    ],
+    "public_index": "?",
+    "cache": null,
+    "frozen": null,
+    "listed_P": false,
+    "scan_P": false,
+    "scan_N": false
+  }
+]

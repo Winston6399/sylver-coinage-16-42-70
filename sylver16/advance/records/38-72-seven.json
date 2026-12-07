@@ -1,0 +1,115 @@
+{
+  "board": [
+    16,
+    38,
+    72
+  ],
+  "through": 369,
+  "blocks": 5939,
+  "residual": {
+    "68": {
+      "published_P": 257,
+      "first_odd_P": 257,
+      "odd_wins": [
+        257
+      ],
+      "checked_through": 355,
+      "restoration_cutoff": 355,
+      "complete_odd": true
+    },
+    "78": {
+      "published_P": 367,
+      "first_odd_P": 367,
+      "odd_wins": [
+        367
+      ],
+      "checked_through": 369,
+      "restoration_cutoff": 505,
+      "complete_odd": false
+    },
+    "84": {
+      "published_P": 139,
+      "first_odd_P": 139,
+      "odd_wins": [
+        139,
+        145
+      ],
+      "checked_through": 245,
+      "restoration_cutoff": 245,
+      "complete_odd": true
+    },
+    "100": {
+      "published_P": 245,
+      "first_odd_P": 245,
+      "odd_wins": [
+        245,
+        265
+      ],
+      "checked_through": 367,
+      "restoration_cutoff": 367,
+      "complete_odd": true
+    },
+    "106": {
+      "published_P": 137,
+      "first_odd_P": 137,
+      "odd_wins": [
+        137,
+        235
+      ],
+      "checked_through": 269,
+      "restoration_cutoff": 269,
+      "complete_odd": true
+    },
+    "116": {
+      "published_P": 229,
+      "first_odd_P": 229,
+      "odd_wins": [
+        229
+      ],
+      "checked_through": 367,
+      "restoration_cutoff": 367,
+      "complete_odd": true
+    },
+    "154": {
+      "published_P": 119,
+      "first_odd_P": 119,
+      "odd_wins": [
+        119,
+        155,
+        185,
+        213
+      ],
+      "checked_through": 257,
+      "restoration_cutoff": 257,
+      "complete_odd": true
+    }
+  },
+  "pending": [],
+  "odd": {
+    "3": "N",
+    "5": "N",
+    "7": "N",
+    "9": "N",
+    "11": "N",
+    "13": "N",
+    "15": "N",
+    "17": "N",
+    "21": "N",
+    "23": "N",
+    "25": "N",
+    "29": "N",
+    "31": "N",
+    "33": "N",
+    "37": "N",
+    "39": "N",
+    "41": "N",
+    "45": "N",
+    "47": "N",
+    "49": "N",
+    "53": "N",
+    "61": "N",
+    "69": "N",
+    "77": "N",
+    "85": "N"
+  }
+}

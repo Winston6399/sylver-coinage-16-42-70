@@ -1,0 +1,52 @@
+[
+  {
+    "move": 42,
+    "parents": 11428,
+    "direct_N": 0,
+    "one_move_to_prior_P": 0,
+    "either": 0,
+    "neither": 11428,
+    "by_move": {},
+    "examples": []
+  },
+  {
+    "move": 70,
+    "parents": 75,
+    "direct_N": 0,
+    "one_move_to_prior_P": 2,
+    "either": 2,
+    "neither": 73,
+    "by_move": {
+      "13": 2
+    },
+    "examples": [
+      [
+        [
+          16,
+          42,
+          140,
+          166
+        ],
+        13,
+        [
+          13,
+          16,
+          140
+        ]
+      ],
+      [
+        [
+          16,
+          42,
+          140
+        ],
+        13,
+        [
+          13,
+          16,
+          140
+        ]
+      ]
+    ]
+  }
+]

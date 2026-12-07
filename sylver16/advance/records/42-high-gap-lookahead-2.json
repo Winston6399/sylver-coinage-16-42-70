@@ -1,0 +1,323 @@
+[
+  {
+    "q": 139,
+    "F": 401,
+    "depth": 2,
+    "rows": [
+      {
+        "e": 139,
+        "q": 152,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 139,
+        "q": 165,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 139,
+        "q": 194,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 139,
+        "q": 207,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 139,
+        "q": 236,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 139,
+        "q": 249,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 139,
+        "q": 291,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 139,
+        "q": 333,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 139,
+        "q": 375,
+        "label": "?",
+        "reply": null
+      }
+    ]
+  },
+  {
+    "q": 131,
+    "F": 377,
+    "depth": 2,
+    "rows": [
+      {
+        "e": 131,
+        "q": 110,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 136,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 141,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 152,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 157,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 178,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 183,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 194,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 199,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 220,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 225,
+        "label": "N",
+        "reply": 8
+      },
+      {
+        "e": 131,
+        "q": 236,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 241,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 267,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 283,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 309,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 325,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 351,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 131,
+        "q": 367,
+        "label": "?",
+        "reply": null
+      }
+    ]
+  },
+  {
+    "q": 123,
+    "F": 359,
+    "depth": 2,
+    "rows": [
+      {
+        "e": 123,
+        "q": 129,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 134,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 145,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 150,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 161,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 166,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 177,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 182,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 193,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 198,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 209,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 214,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 225,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 230,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 241,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 257,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 273,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 289,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 305,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 321,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 337,
+        "label": "?",
+        "reply": null
+      },
+      {
+        "e": 123,
+        "q": 353,
+        "label": "?",
+        "reply": null
+      }
+    ]
+  }
+]

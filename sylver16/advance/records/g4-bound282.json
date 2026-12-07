@@ -1,0 +1,36 @@
+{
+  "new_odd_witnesses": {
+    "277": 70,
+    "279": 42
+  },
+  "base": [
+    16,
+    20,
+    28
+  ],
+  "first_unexcluded": 282,
+  "prior_bound": 270,
+  "pair": [
+    270,
+    282
+  ],
+  "first_winning_odds_after_even": {
+    "258": 117,
+    "274": 143,
+    "278": 643,
+    "294": 315
+  },
+  "odd_N_by_first_greater": [
+    137,
+    139,
+    147
+  ],
+  "odd_N_by_ordinary_reply": {
+    "129": 95
+  },
+  "ordinary_P_genus": 118,
+  "next_even_witnesses": {
+    "274": 262,
+    "278": 266
+  }
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "third": 2,
+    "fourth": 3,
+    "coins": [
+      2,
+      3
+    ],
+    "genus": 1
+  },
+  {
+    "third": 4,
+    "fourth": 6,
+    "coins": [
+      4,
+      6
+    ],
+    "half_F": 1,
+    "half_genus": 1,
+    "halves": 2,
+    "profiles": 3
+  },
+  {
+    "third": 6,
+    "fourth": 7,
+    "coins": [
+      6,
+      7,
+      16
+    ],
+    "genus": 11
+  },
+  {
+    "third": 8,
+    "fourth": 14,
+    "coins": [
+      8,
+      14
+    ],
+    "half_F": 17,
+    "half_genus": 9,
+    "halves": 17,
+    "profiles": 230
+  },
+  {
+    "third": 10,
+    "fourth": 9,
+    "coins": [
+      9,
+      10,
+      16
+    ],
+    "genus": 20
+  },
+  {
+    "third": 12,
+    "fourth": 14,
+    "coins": [
+      12,
+      14,
+      16
+    ],
+    "half_F": 17,
+    "half_genus": 9,
+    "halves": 22,
+    "profiles": 454
+  },
+  {
+    "third": 14,
+    "fourth": 8,
+    "coins": [
+      8,
+      14
+    ],
+    "half_F": 17,
+    "half_genus": 9,
+    "halves": 17,
+    "profiles": 230
+  },
+  {
+    "third": 18,
+    "fourth": 5,
+    "coins": [
+      5,
+      16,
+      18
+    ],
+    "genus": 18
+  },
+  {
+    "third": 20,
+    "fourth": 25,
+    "coins": [
+      16,
+      20,
+      25,
+      42
+    ],
+    "genus": 48
+  },
+  {
+    "third": 22,
+    "fourth": 68,
+    "coins": [
+      16,
+      22,
+      42,
+      68
+    ],
+    "half_F": 47,
+    "half_genus": 24,
+    "halves": 414,
+    "profiles": 238831
+  },
+  {
+    "third": 24,
+    "fourth": 10,
+    "coins": [
+      10,
+      16,
+      24
+    ],
+    "half_F": 19,
+    "half_genus": 10,
+    "halves": 26,
+    "profiles": 619
+  },
+  {
+    "third": 26,
+    "fourth": 88,
+    "coins": [
+      16,
+      26,
+      88
+    ],
+    "half_F": 75,
+    "half_genus": 38,
+    "halves": 1687,
+    "profiles": 4465348
+  },
+  {
+    "third": 28,
+    "fourth": 25,
+    "coins": [
+      16,
+      25,
+      28,
+      42
+    ],
+    "genus": 56
+  },
+  {
+    "third": 30,
+    "fourth": 41,
+    "coins": [
+      16,
+      30,
+      41,
+      42
+    ],
+    "genus": 72
+  },
+  {
+    "third": 34,
+    "fourth": 11,
+    "coins": [
+      11,
+      16,
+      34,
+      42
+    ],
+    "genus": 41
+  },
+  {
+    "third": 36,
+    "fourth": 30,
+    "coins": [
+      16,
+      30,
+      36,
+      42
+    ],
+    "half_F": 43,
+    "half_genus": 22,
+    "halves": 494,
+    "profiles": 302100
+  },
+  {
+    "third": 38,
+    "fourth": 50,
+    "coins": [
+      16,
+      38,
+      42,
+      50
+    ],
+    "half_F": 55,
+    "half_genus": 28,
+    "halves": 1154,
+    "profiles": 2046063
+  },
+  {
+    "third": 40,
+    "fourth": 23,
+    "coins": [
+      16,
+      23,
+      40,
+      42
+    ],
+    "genus": 63
+  },
+  {
+    "third": 44,
+    "fourth": 46,
+    "coins": [
+      16,
+      42,
+      44,
+      46
+    ],
+    "half_F": 57,
+    "half_genus": 29,
+    "halves": 1482,
+    "profiles": 3063313
+  },
+  {
+    "third": 46,
+    "fourth": 44,
+    "coins": [
+      16,
+      42,
+      44,
+      46
+    ],
+    "half_F": 57,
+    "half_genus": 29,
+    "halves": 1482,
+    "profiles": 3063313
+  },
+  {
+    "third": 50,
+    "fourth": 38,
+    "coins": [
+      16,
+      38,
+      42,
+      50
+    ],
+    "half_F": 55,
+    "half_genus": 28,
+    "halves": 1154,
+    "profiles": 2046063
+  },
+  {
+    "third": 52,
+    "fourth": 40,
+    "coins": [
+      16,
+      40,
+      42,
+      52
+    ],
+    "half_F": 59,
+    "half_genus": 30,
+    "halves": 1857,
+    "profiles": 3897339
+  },
+  {
+    "third": 54,
+    "fourth": 17,
+    "coins": [
+      16,
+      17,
+      42,
+      54
+    ],
+    "genus": 60
+  },
+  {
+    "third": 56,
+    "fourth": 27,
+    "coins": [
+      16,
+      27,
+      42,
+      56
+    ],
+    "genus": 75
+  },
+  {
+    "third": 60,
+    "fourth": 33,
+    "coins": [
+      16,
+      33,
+      42,
+      60
+    ],
+    "genus": 84
+  }
+]

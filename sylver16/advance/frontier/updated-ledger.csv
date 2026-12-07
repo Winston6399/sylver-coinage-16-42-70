@@ -1,0 +1,46 @@
+even_move,reply,minimal_P_generators,evidence,child_half_F,child_half_genus,ender_sixths_on_originally_open_rows
+2,3,2 3,upstream certificate,-1,0,
+4,6,4 6,upstream certificate,41,21,
+6,4,4 6,upstream certificate,13,7,
+8,14,8 14,upstream certificate,73,37,
+10,9,9 10 16,upstream certificate,27,14,
+12,14,12 14 16,upstream certificate,53,27,
+14,8,8 14,upstream certificate,33,17,
+18,5,5 16 18,upstream certificate,39,20,
+20,34,16 20 34,upstream certificate,65,33,
+22,12,12 16 22,upstream certificate,37,21,
+24,10,10 16 24,upstream certificate,81,41,
+26,11,11 16 26 40,upstream certificate,38,24,
+28,38,16 28 38 40,upstream certificate,69,35,
+30,17,16 17 30 40,upstream certificate,41,25,
+34,20,16 20 34,upstream certificate,55,30,
+36,50,16 36 40 50,upstream search,73,37,
+38,28,16 28 38 40,upstream certificate,49,29,
+42,28,16 28 40 42,upstream search,47,30,
+44,33,16 33 40 44 68 86,local certificate,69,37,
+46,20,16 20 46,upstream certificate,61,33,
+50,36,16 36 40 50,upstream search,55,32,
+52,21,16 21 40 52 86,local certificate,81,41,
+54,52,16 40 52 54,upstream search,73,37,
+58,87,16 40 58 68 86 87,packed layers and independent exhaustive enumeration,55,33,3 5 7 9 17
+60,127,16 40 60 68 86 127,independent half-first and layer-first recurrences through 127,69,39,3 5 7
+62,85,16 40 62 68 85 86,half-first recurrence and independent exhaustive enumeration,69,37,3 5 7
+66,515,16 40 66 68 86 515,two independent parity and ideal recurrences through 515,55,34,3 5 9
+70,21,16 21 40 68 70,local certificate,81,41,
+74,91,16 40 68 74 86 91,packed layers and independent exhaustive enumeration,55,35,3 5 7 9
+76,83,16 40 68 76 83 86,packed layers and independent exhaustive enumeration,73,41,3 5 7 9
+78,83,16 40 68 78 83 86,both parity recurrences and independent exhaustive enumeration,69,39,3 5 7
+82,53,16 40 53 68 82 86,cold proof and independent exhaustive enumeration,55,36,3 5 7 9
+90,89,16 40 68 86 89 90,packed layers and independent exhaustive enumeration,57,37,3 5 7 9
+92,645,16 40 68 86 92 645,independent half-first and layer-first recurrences,81,43,3 5 7 9
+94,189,16 40 68 86 94 189,independent half-first and layer-first recurrences,73,41,3 5 7 9 27
+98,261,16 40 68 86 98 261,independent half-first and layer-first recurrences,61,38,3 5 7 9
+106,199,16 40 68 86 106 199,independent half-first and layer-first recurrences,65,39,3 5 7 9
+110,277,16 40 68 86 110 277,independent half-first and layer-first recurrences,81,43,3 5 7 9 27 35
+114,67,16 40 67 68 86 114,discovery scan and fresh exhaustive enumeration,69,40,3 5 7 9
+122,109,16 40 68 86 109 122,independent half-first and layer-first recurrences through 109,73,41,3 5 7 9 27
+130,59,16 40 59 68 86 130,discovery scan and fresh exhaustive enumeration,69,41,3 5 7 9
+138,271,16 40 68 86 138 271,independent half-first and layer-first recurrences,81,43,3 5 7 9 27 35
+146,317,16 40 68 86 146 317,independent half-first and layer-first recurrences,69,42,3 5 7 9
+162,137,16 40 68 86 137 162,independent half-first and layer-first recurrences,73,43,3 5 7 9 27
+178,139,16 40 68 86 139 178,independent half-first and layer-first recurrences,81,44,3 5 7 9 27 35

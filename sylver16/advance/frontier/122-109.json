@@ -1,0 +1,26 @@
+{
+  "coins": [
+    16,
+    40,
+    68,
+    86,
+    122
+  ],
+  "half_first": {
+    "half": 9481816417519671377662,
+    "groups": 10678,
+    "total_groups": 10678,
+    "profiles": 100340659,
+    "through": 109,
+    "first_odd": 109,
+    "controls": 0,
+    "seconds": 2293.63
+  },
+  "layer_first": {
+    "even_move": 122,
+    "first_odd": 109,
+    "through": 109
+  },
+  "F": 255,
+  "genus": 136
+}

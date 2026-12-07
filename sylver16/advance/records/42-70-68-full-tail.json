@@ -1,0 +1,27 @@
+{
+  "seed_top": 513,
+  "last": 1997,
+  "target_generators": [
+    [
+      8,
+      21,
+      35,
+      34
+    ]
+  ],
+  "odd_wins_after_seed": {
+    "2427339197718607383428862": [
+      1835
+    ]
+  },
+  "certified_no_odd_tail": {},
+  "derived_periods": {},
+  "first_odd": {
+    "2427339197718607383428862": 1835
+  },
+  "active_groups": 19,
+  "boundary_groups": 157,
+  "active_ideals": 285808,
+  "audited": false,
+  "row_digest": "a59ac2bfc46ac144eaabe980e3111b18b0de70493704f407505d664088f02a51"
+}

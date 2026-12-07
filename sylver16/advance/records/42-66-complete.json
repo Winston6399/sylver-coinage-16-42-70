@@ -1,0 +1,33 @@
+{
+  "coins": [
+    16,
+    42,
+    66
+  ],
+  "winners": [
+    267,
+    321
+  ],
+  "odd_run": {
+    "half": 76002357988579866509054,
+    "halves": 6984,
+    "states": 78141398,
+    "bytes": 2816538382,
+    "resumed_through": 267,
+    "through": 419,
+    "least_odd_win": 267,
+    "seconds": 137.18,
+    "odd_wins": [
+      267,
+      321
+    ],
+    "odd_cutoff": 419,
+    "complete_odd": true
+  },
+  "even_proof": "42-66-layer419-proof.json",
+  "last_even": {
+    "move": 62,
+    "refutation": 753,
+    "proof": "42-82-certificate.json"
+  }
+}

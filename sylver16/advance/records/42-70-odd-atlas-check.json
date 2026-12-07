@@ -1,0 +1,16 @@
+{
+  "coins": [
+    16,
+    42,
+    70
+  ],
+  "halves": 8171,
+  "profiles": 126025637,
+  "matched_first_hits": 8171,
+  "odd_gaps": 25,
+  "ordinary_options": 2172,
+  "winning_replies": 44,
+  "distinct_boards": 1897,
+  "coordinate_label_sha256": "476ae55c3c150921e4f54d0a93f97ac18ab863f4f2e363e3df53985baf6c9bce",
+  "odd_winning_moves": []
+}

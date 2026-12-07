@@ -1,0 +1,535 @@
+{
+  "as_of": "2026-12-05 Asia/Singapore",
+  "registries": {
+    "Crossref": {
+      "url": "https://api.crossref.org/works?query.bibliographic=Sylver+Coinage&rows=100&select=DOI%2Ctitle%2Cpublished",
+      "total": 4316,
+      "rows": [
+        [
+          [
+            "Twenty Questions Concerning Conway's Sylver Coinage"
+          ],
+          "10.1080/00029890.1976.11994197"
+        ],
+        [
+          [
+            "…, Welter’s Game, Sylver Coinage, Dots-and-Boxes,…"
+          ],
+          "10.1090/psapm/043/1095544"
+        ],
+        [
+          [
+            "Numerical Semigroups and the Game of Sylver Coinage"
+          ],
+          "10.1080/00029890.2020.1785254"
+        ],
+        [
+          [
+            "Construction of an endgame rulebook for Sylver Coinage using trees of numerical semigroups"
+          ],
+          "10.1080/00927872.2025.2456089"
+        ],
+        [
+          [
+            "A Heuristic Approach to the Game of Sylver Coinage"
+          ],
+          "10.1007/978-3-031-11488-5_6"
+        ],
+        [
+          [
+            "SYLVER: Modelling the Impact of Silviculture on Yield, Lumber Value, and Economic Return"
+          ],
+          "10.5558/tfc64127b1-2"
+        ],
+        [
+          [
+            "CRYSTALLIZATION FIELDS OF CONDENSED SCANDIUM-SYLVER AND GALLIUM-SILVER PHOSPHATES"
+          ],
+          "10.17628/ecb.2019.8.164-170"
+        ]
+      ]
+    },
+    "OpenAlex": {
+      "url": "https://api.openalex.org/works?filter=title.search%3Asylver+coinage&per_page=100",
+      "total": 11,
+      "rows": [
+        [
+          "Theory and Practice of Sylver Coinage",
+          "https://openalex.org/W4318624736"
+        ],
+        [
+          "A Heuristic Approach to the Game of Sylver Coinage",
+          "https://openalex.org/W4289354705"
+        ],
+        [
+          "Research on the algorithm for the Sylver Coinage Game",
+          "https://openalex.org/W2372737907"
+        ],
+        [
+          "Numerical Semigroups and the Game of Sylver Coinage",
+          "https://openalex.org/W3088307503"
+        ],
+        [
+          "…, Welter’s Game, Sylver Coinage, Dots-and-Boxes,…",
+          "https://openalex.org/W4244107989"
+        ],
+        [
+          "Twenty Questions Concerning Conway's Sylver Coinage",
+          "https://openalex.org/W2318879138"
+        ],
+        [
+          "Construction of an endgame rulebook for Sylver Coinage using trees of numerical semigroups",
+          "https://openalex.org/W4407136543"
+        ],
+        [
+          "A Further Investigation of Positions in Sylver Coinage for Which Four Has Been Chosen",
+          "https://openalex.org/W4366850931"
+        ],
+        [
+          "A248380 - Sylver Coinage: oracle-validated spec + kernel-certified base content (Lean 4)",
+          "https://openalex.org/W7233602385"
+        ],
+        [
+          "Exact Structural Theorems, Periodic Level-Set Dichotomy, and 19,983-Term Extension for Conway's Sylver Coinage G(3, n) (OEIS A046671)",
+          "https://openalex.org/W7242271728"
+        ],
+        [
+          "Sylver Coinage: Closed-Form Mod-4 Kunz Slices k_2 in {0..6}, Boyers Prop. 8(5) Repair, and Non-Monotone H_{12}..H_{30} Crossover",
+          "https://openalex.org/W7242105480"
+        ]
+      ]
+    },
+    "DataCite": {
+      "url": "https://api.datacite.org/dois?query=titles.title%3A%22Sylver+Coinage%22&page%5Bsize%5D=100",
+      "total": 12,
+      "rows": [
+        [
+          "Sylver Coinage: Closed-Form Mod-4 Kunz Slices k_2 in {0..6}, Boyers Prop. 8(5) Repair, and Non-Monotone H_{12}..H_{30} Crossover",
+          "10.5281/zenodo.24756933"
+        ],
+        [
+          "Sylver Coinage: Closed-Form Mod-4 Kunz Slices k_2 in {0..6}, Boyers Prop. 8(5) Repair, and Non-Monotone H_{12}..H_{30} Crossover",
+          "10.5281/zenodo.24756934"
+        ],
+        [
+          "Exact Structural Theorems, Periodic Level-Set Dichotomy, and 19,983-Term Extension for Conway's Sylver Coinage G(3, n) (OEIS A046671)",
+          "10.5281/zenodo.24749417"
+        ],
+        [
+          "Exact Structural Theorems, Periodic Level-Set Dichotomy, and 19,983-Term Extension for Conway's Sylver Coinage G(3, n) (OEIS A046671)",
+          "10.5281/zenodo.24749416"
+        ],
+        [
+          "A248380 - Sylver Coinage: oracle-validated spec + kernel-certified base content (Lean 4)",
+          "10.5281/zenodo.24244922"
+        ],
+        [
+          "A248380 - Sylver Coinage: oracle-validated spec + kernel-certified base content (Lean 4)",
+          "10.5281/zenodo.24244923"
+        ],
+        [
+          "On Winning Strategies in Sylver Coinage When 4 Has Been Chosen",
+          "10.5281/zenodo.13909213"
+        ],
+        [
+          "On Winning Strategies in Sylver Coinage When 4 Has Been Chosen",
+          "10.5281/zenodo.13909212"
+        ],
+        [
+          "A Further Investigation of Positions in Sylver Coinage for Which Four Has Been Chosen",
+          "10.5281/zenodo.7859046"
+        ],
+        [
+          "A Further Investigation of Positions in Sylver Coinage for Which Four Has Been Chosen",
+          "10.5281/zenodo.7859047"
+        ],
+        [
+          "Theory and Practice of Sylver Coinage",
+          "10.5281/zenodo.7590152"
+        ],
+        [
+          "Theory and Practice of Sylver Coinage",
+          "10.5281/zenodo.7590153"
+        ]
+      ]
+    },
+    "arXiv": {
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22sylver+coinage%22&max_results=100",
+      "total": "0",
+      "rows": []
+    },
+    "zbMATH": {
+      "url": "https://api.zbmath.org/v1/document/_search?search_string=ti%3A%22sylver+coinage%22&results_per_page=100",
+      "total": 6,
+      "rows": [
+        [
+          {
+            "addition": null,
+            "original": null,
+            "subtitle": null,
+            "title": "Welter's game, Sylver coinage, dots-and-boxes, ..."
+          },
+          "0736.90087"
+        ],
+        [
+          {
+            "addition": null,
+            "original": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+            "subtitle": null,
+            "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+          },
+          "1575.91024"
+        ],
+        [
+          {
+            "addition": null,
+            "original": "zbMATH Open Web Interface contents unavailable due to conflicting licenses.",
+            "subtitle": null,
+            "title": "zbMATH Open Web Interface contents unavailable due to conflicting licenses."
+          },
+          "1448.91006"
+        ],
+        [
+          {
+            "addition": null,
+            "original": null,
+            "subtitle": null,
+            "title": "Theory and practice of Sylver Coinage"
+          },
+          "1050.91016"
+        ],
+        [
+          {
+            "addition": null,
+            "original": null,
+            "subtitle": null,
+            "title": "A further investigation of positions in sylver coinage for which four has been chosen"
+          },
+          "1537.91060"
+        ],
+        [
+          {
+            "addition": null,
+            "original": null,
+            "subtitle": null,
+            "title": "On winning strategies in Sylver Coinage when 4 has been chosen"
+          },
+          "1575.91023"
+        ]
+      ]
+    },
+    "forks": {
+      "url": "https://api.github.com/repos/rudi-cilibrasi/sylver-coinage/forks?per_page=100",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    "issues": {
+      "url": "https://api.github.com/repos/rudi-cilibrasi/sylver-coinage/issues?state=all&per_page=100",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    "issues2": {
+      "url": "https://api.github.com/repos/rudi-cilibrasi/sylver-coinage/issues?state=all&per_page=100&page=2",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    "comments": {
+      "url": "https://api.github.com/repos/rudi-cilibrasi/sylver-coinage/issues/comments?per_page=100",
+      "error": "HTTP Error 403: rate limit exceeded"
+    }
+  },
+  "github_discovery": [
+    "noel-friedrich/terminal",
+    "rudi-cilibrasi/sylver-coinage",
+    "gilad-moskowitz/SylverCoinage",
+    "Invisibility17/sylver-coinage",
+    "mathdiscoveries/sylver-coinage-openings",
+    "SylverCoinage/2021ATSubmissions",
+    "SylverCoinage/testingPackage",
+    "kyle-west/sylver-coinage-vanilla",
+    "abhijeetdinkale-arch/combinatorial-discoveries",
+    "abhidinkale/combinatorial-discoveries",
+    "jeremylt/Presentations",
+    "kdsavery/Sylver-Coinage",
+    "RgvdZ/SlyverGame",
+    "kyle-west/sylver-coinage",
+    "kyledsavery/SylverCoinage",
+    "Shane-Stevenson/SylverCoinageAI",
+    "kyle-west/kyle-west",
+    "sen-ltd/sylver-coinage",
+    "s-swapnil/sylver_coinage",
+    "Max-Prilutsky/Sylver_Coinage",
+    "aschmit/SylverCoinage",
+    "Sylver-Coinage/Sylver-Coinage.github.io",
+    "jdclarke5/sylver",
+    "denishsharma/dump-iitgn-exp-slyver-game",
+    "HooveSec/sylver-coinage",
+    "queelius/oeis",
+    "raidwaleed/raidwaleed"
+  ],
+  "upstream_scan_records": {
+    "sylver/campaigns/o16-2026-10-09/scan/finite_answers.jsonl": [
+      {
+        "r": 42,
+        "answer": null,
+        "candidates": 39,
+        "classified": 22
+      },
+      {
+        "r": 70,
+        "answer": null,
+        "candidates": 67,
+        "classified": 13
+      }
+    ],
+    "sylver/campaigns/o16-2026-10-09/scan/o16_scan2.jsonl": [
+      {
+        "r": 42,
+        "answer": null,
+        "candidates": 39,
+        "classified": 0
+      },
+      {
+        "r": 70,
+        "answer": null,
+        "candidates": 67,
+        "classified": 7
+      }
+    ],
+    "sylver/campaigns/o16-2026-10-09/scan/o16_scan3.jsonl": [
+      {
+        "r": 42,
+        "answer": null,
+        "candidates": 39,
+        "classified": 14
+      }
+    ]
+  },
+  "upstream_history": {
+    "refs": [
+      "refs/heads/docs/film-refresh b224771a8c4c95734ea5185cddca2201bcf89959",
+      "refs/heads/docs/history-film d02d6a9a0606c2a755a1fc146589609264d8e533",
+      "refs/heads/docs/mint-kunz c7dccdaa03363ed3bded7977044d3bb5361a37f8",
+      "refs/heads/docs/mint-openings 9a2858f07bddcb1589ad538965512980bb2fc3f2",
+      "refs/heads/docs/mp4-chapters b1ba1cb2fcc09b6566dd49dc2cb7675eda33663d",
+      "refs/heads/docs/mp4-size-1018 7ccb40720dd283f7bf39853beebb0f985dca8199",
+      "refs/heads/docs/readme-poster 47787303a551047c2901c58bc4722af6785f81c3",
+      "refs/heads/docs/social-cards ec0b3b119e15b4a19756482151291d756b0a6783",
+      "refs/heads/docs/weekly-summary-2026-09-28 08fc25f0b2727b58adbdc4760cacf2dcef251f33",
+      "refs/heads/engine/kunz-p-table d04ebe1147875595ddb361c33c200326429bfa29",
+      "refs/heads/feature/book-of-w a72a1ca98fa0d6fbaeb3b8b9b4dd5f8053eed212",
+      "refs/heads/feature/book-page aecd31660bce67dfb2fe15bc3b4331fe27b3d60d",
+      "refs/heads/feature/book-player-w 9461cd1a98a29f4eb942f803e30f5622c6ce7529",
+      "refs/heads/feature/certificate-golf 872b6922ea746d69287c13faa6207f325f345679",
+      "refs/heads/feature/fast-solver f57d4aa84923b902c4e91c750bae82cfa552026c",
+      "refs/heads/feature/game-arena ce19c9b4ffc5b63fb6a08107790c031111f6682a",
+      "refs/heads/feature/lean-memo e7b2ade2c500a262df11aba5311139009dc985cf",
+      "refs/heads/feature/parallel-solver 224782dd18535b82372c1bd7a49b13510412355a",
+      "refs/heads/feature/player-sandbox e9cbf6bbfb7fc1e126bbe4b4b483feeec11db8c0",
+      "refs/heads/feature/proof-search-arena 4492438494590a7ab1296264fb92a7f8a0e59536",
+      "refs/heads/fix/arena-accounting-sandbox ecb0fdd77282fabb37d9fadb4f6d9ed2d296aa2f",
+      "refs/heads/fix/referee-nesting 0e3ccc02fd435588f0595940b076e09de43ea8a1",
+      "refs/heads/main f1a77d40e6d7a70ade36c0df1030dc8b8b5436d8",
+      "refs/heads/pages-demo fe4b1b5a26a85cbcc3bf8860340d4898c9d83d48",
+      "refs/heads/research/book-of-u 0b2b7afc71aea30940d2c89c99ddf1767b9e0fb4",
+      "refs/heads/research/c72-132 6ce2462157436f7813542329b3e462eb44a978c7",
+      "refs/heads/research/c72-certify 6516ccfef80f294409a77d2721ab012c7c281a8b",
+      "refs/heads/research/certify-b-move-66 d235ec895fe40ae7cceb37a2a86dfb216155583c",
+      "refs/heads/research/kunz-engine 16a3e54a85f73a1fa641d1d530f4b3b481a251aa",
+      "refs/heads/research/novelty-correction 699b4e7ec8e33c4f3cfb21d47ea38f493cba53da",
+      "refs/heads/research/o16-rescan 7e7fbcba8ff089fe0161790076d31537356b7dee",
+      "refs/heads/research/o16-round3 f651e68e4561aec5170a74db4bcace2710b82553",
+      "refs/heads/research/opening-16-ledger 48f506a8d2b4b4dd656e885f3f073ddd797fe4b9",
+      "refs/heads/research/r38-100-245-68-257 33c954a8b54479a8d42d0fe1f295b41cf071119e",
+      "refs/heads/research/r38-116-229 9df6a1ea8cf922e1d92deca141efb191e75d91d0",
+      "refs/heads/research/r38-72-answers-38 b8ae33651773bcd2e8d5f772bf77667db621fb2e",
+      "refs/heads/research/r38-deep-final fe959e2d1ad213991e398f1cafdcc2228e5a0ed1",
+      "refs/heads/research/r38-deep-long 81678173132b95b17b3263fe9c949d5f975c8040",
+      "refs/heads/research/r38-hunt-retry d8bad6253217f256f141a45580e7469a6ba0fac3",
+      "refs/heads/research/r38-p-table-hunt 68d5e68bb496415bc10b5798e31dc97f1e281b49",
+      "refs/heads/research/r38-pass2 80f74a7a7f924ebc4c37b9aded504bf02edab3d1",
+      "refs/heads/research/r38-search-update 05502608d7e082ded75a276b8c78c7b4181f28fc",
+      "refs/heads/research/r40-82-fails 4998098ffaf37664a7474d58a98c91a482ebca69",
+      "refs/heads/research/r40-82-odd e7e862b7e1462aa28559871a069297bce301a1be",
+      "refs/heads/research/r40-86-even de3b769a292905ef88043191941e262c72df4f94",
+      "refs/heads/research/r40-b58 63558635d4ef42cbab2bd4a31910f99535a45af5",
+      "refs/heads/research/r40-b66 9288e5d9f4672db49213c8ffad111301284678fb",
+      "refs/heads/research/r40-b78 e65ee0823be1e2bf1ca42695815b354268029830",
+      "refs/heads/research/r40-pass-k 450f2751721b27974e22925077ebe013ed96fff9",
+      "refs/heads/research/r40-short-route 87c064e3555337a2e7fd8528953ddf13f9f6ac85",
+      "refs/heads/research/r40-start 4a7a320648c5f4cd80b98cd659be567d9d396da2",
+      "refs/heads/research/reply-38-b56 1007dd66393572fe9a134f807792a09c7aa7d768",
+      "refs/heads/research/reply-38-blockers b5addcc5808f1d399321ee59508984433dd44433",
+      "refs/heads/research/w-one-2026-09-27 1e8dd80adfe16c66fade98d25b87e2f01f1efe50",
+      "refs/heads/research/w-p-2026-09-27 af05e0bb61224b8e2762f0a5c58ff097f4a6fb61",
+      "refs/heads/research/w-seven-branch-search 2fab16e808684add436ab9c52f2d2ec7710424df",
+      "refs/heads/research/w-six-continuation da8c656ba5aed6e30e59bcf64c05edb99432f472",
+      "refs/heads/research/w-three-2026-09-27 9797d95c363f2a798c4a105136c5ae00cb249fc4",
+      "refs/heads/research/w-two-2026-09-27 88aee498d2c924cabc653409db29606c81bcd822",
+      "refs/heads/research/x-681 6bd46841788e77e66ad73ee1d05996f49e5daee5",
+      "refs/heads/research/x-687 075e422fc8a2cc805a141053ccb88a61a3fe42f4",
+      "refs/heads/research/x-701 cb19dc9be36c5034a007d1fc2ef2314f7119a6a2",
+      "refs/heads/research/y-28 a5d9d9b84725af6d319e414b67112a87f9a23891",
+      "refs/heads/research/z-30 46d7f46ab7d2e76b1fcbd5c085c85e231298ea6f",
+      "refs/heads/sicherman-correspondence 4389051b7b09cf654ac1478be652f1ca336a593b",
+      "refs/tags/story-2026-10-10 793b7eee1c0b16d80fef5a8d652065e24e4a3ba2",
+      "refs/tags/v1.0 9567dde743636e6563a97a3a891f2b3c978de09f"
+    ],
+    "commits": 324,
+    "counts": {
+      "blobs": 3766,
+      "gzip": 9,
+      "binary_skipped": 16,
+      "text_searched": 3750
+    },
+    "hits": []
+  },
+  "other_sources": {
+    "W2372737907": {
+      "url": "https://api.openalex.org/works/W2372737907",
+      "title": "Research on the algorithm for the Sylver Coinage Game",
+      "date": "2010-01-01",
+      "authors": [
+        "Gu Pei"
+      ],
+      "locations": [
+        "https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=YSKT201003045"
+      ]
+    },
+    "W4289354705": {
+      "url": "https://api.openalex.org/works/W4289354705",
+      "title": "A Heuristic Approach to the Game of Sylver Coinage",
+      "date": "2022-08-01",
+      "authors": [
+        "Gilad Moskowitz",
+        "Vadim Ponomarenko"
+      ],
+      "locations": [
+        "https://doi.org/10.1007/978-3-031-11488-5_6"
+      ]
+    },
+    "1991": {
+      "url": "https://sicherman.net/sylver/sylver1991.dvi.gz",
+      "sha256": "aef84cf8e36702a383fddb1cfe8917d27b65f44498ad0f7b115d647e1d7004a7",
+      "bytes": 27926,
+      "hit": []
+    },
+    "1996": {
+      "url": "https://sicherman.net/sylver/sylver1996.dvi.gz",
+      "sha256": "8bb4fda312959b04795679ac64ff34768d5354987e5ab0c76ca6e6cb1b2339dc",
+      "bytes": 12747,
+      "hit": []
+    },
+    "gilad-moskowitz/SylverCoinage@master": {
+      "url": "https://codeload.github.com/gilad-moskowitz/SylverCoinage/zip/refs/heads/master",
+      "sha256": "c70dffb80f8c6515de8b233cdbed845013f468b4ddcf040a24f3c4343dbee21b",
+      "commit": "89297ceb5851e561dd7c6c6029a3afd2dcf13a32",
+      "text_files": 53,
+      "hits": [],
+      "num_hits": 0
+    },
+    "mathdiscoveries/sylver-coinage-openings@main": {
+      "url": "https://codeload.github.com/mathdiscoveries/sylver-coinage-openings/zip/refs/heads/main",
+      "sha256": "057c14f0ee3b7e56e4a992b8bc288b93338697406fe865b9c01a2160433e224f",
+      "commit": "baccd071d005e121156115085dc88dc2d351d3e5",
+      "text_files": 87,
+      "hits": [],
+      "num_hits": 0
+    },
+    "abhidinkale/combinatorial-discoveries@main": {
+      "url": "https://codeload.github.com/abhidinkale/combinatorial-discoveries/zip/refs/heads/main",
+      "sha256": "fffad1a9a5cf59ab5158d7fd78cc862e6bb263b38e0c822274ed5b8fe0a18566",
+      "commit": "17f994dc4eaf78c11f4a360638f4044a645a7d03",
+      "text_files": 62,
+      "hits": [],
+      "num_hits": 0
+    },
+    "HooveSec/sylver-coinage@main": {
+      "url": "https://codeload.github.com/HooveSec/sylver-coinage/zip/refs/heads/main",
+      "sha256": "ea325633a134b33df388587bbca03a41b4ea3ce400466936a896ef7581a49b11",
+      "commit": "4fd851ec726b0be5e4174d9652f925d51846135d",
+      "text_files": 4262,
+      "hits": [
+        [
+          "sylver-coinage-main/sylver/campaigns/external-2026-11-26/certificates/lanes/g4lane_tries.tsv",
+          "2026-11-24 04:50:55 EST\t\n16,42\t70\tERR(rc=101)\t2\t10800\tpfai"
+        ]
+      ],
+      "num_hits": 1
+    },
+    "Invisibility17/sylver-coinage@master": {
+      "url": "https://codeload.github.com/Invisibility17/sylver-coinage/zip/refs/heads/master",
+      "sha256": "5864ad64e67ba748ed6ea037e25bdb049b5a83528e76d4145de5553499ba32a4",
+      "commit": "f61c86e4a36d7cf981ead4d9a62c062bcd206fba",
+      "text_files": 20,
+      "hits": [],
+      "num_hits": 0
+    },
+    "SylverCoinage/2021ATSubmissions@main": {
+      "url": "https://codeload.github.com/SylverCoinage/2021ATSubmissions/zip/refs/heads/main",
+      "sha256": "d36f2a5bb8c990d0c4c049d31d66cb5da1edfdc6dbbf83f5c505765b36ad9454",
+      "commit": "fd4167a652ee95c13ca245dee4d131c7a94123e3",
+      "text_files": 1,
+      "hits": [],
+      "num_hits": 0
+    }
+  },
+  "exact_previous_attempt": {
+    "prs": [
+      {
+        "url": "https://github.com/HooveSec/sylver-coinage/pull/2",
+        "created_at": "2026-11-27T04:18:28Z",
+        "merged_at": "2026-11-27T04:35:02Z"
+      },
+      {
+        "url": "https://github.com/HooveSec/sylver-coinage/pull/1",
+        "created_at": "2026-11-06T05:02:18Z",
+        "merged_at": "2026-11-27T04:06:55Z"
+      }
+    ],
+    "branches": [
+      "cursor/external-2026-10-19-notes-da9e",
+      "cursor/external-2026-11-26-checks-5eb4",
+      "main"
+    ],
+    "commit": "4fd851ec726b0be5e4174d9652f925d51846135d",
+    "line": 193,
+    "row": [
+      "16,42",
+      "70",
+      "ERR(rc=101)",
+      "2",
+      "10800",
+      "pfail=-1",
+      "2026-11-24 04:50:57 EST",
+      ""
+    ],
+    "log_blob_sha256": "5e991137327b5f9d9933aa3b9ea25e82314f7bcfb2b8876ffa4e59c531194824"
+  },
+  "canonical_checks": {
+    "distinct_public_P": 20479,
+    "positions": {
+      "16,42": {
+        "cache": null,
+        "frozen": null,
+        "scan_P": false,
+        "scan_N": false,
+        "public_P": false,
+        "direct_wins": []
+      },
+      "16,70": {
+        "cache": null,
+        "frozen": null,
+        "scan_P": false,
+        "scan_N": false,
+        "public_P": false,
+        "direct_wins": []
+      },
+      "16,42,70": {
+        "cache": null,
+        "frozen": null,
+        "scan_P": false,
+        "scan_N": false,
+        "public_P": false,
+        "direct_wins": []
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+even_move,reply,minimal_P_generators,evidence,child_half_F,child_half_genus,ender_sixths_on_open_rows
+2,3,2 3,upstream certificate,-1,0,
+4,6,4 6,upstream certificate,41,21,
+6,4,4 6,upstream certificate,13,7,
+8,14,8 14,upstream certificate,73,37,
+10,9,9 10 16,upstream certificate,27,14,
+12,14,12 14 16,upstream certificate,53,27,
+14,8,8 14,upstream certificate,33,17,
+18,5,5 16 18,upstream certificate,39,20,
+20,34,16 20 34,upstream certificate,65,33,
+22,12,12 16 22,upstream certificate,37,21,
+24,10,10 16 24,upstream certificate,81,41,
+26,11,11 16 26 40,upstream certificate,38,24,
+28,38,16 28 38 40,upstream certificate,69,35,
+30,17,16 17 30 40,upstream certificate,41,25,
+34,20,16 20 34,upstream certificate,55,30,
+36,50,16 36 40 50,upstream search,73,37,
+38,28,16 28 38 40,upstream certificate,49,29,
+42,28,16 28 40 42,upstream search,47,30,
+44,33,16 33 40 44 68 86,local certificate,69,37,
+46,20,16 20 46,upstream certificate,61,33,
+50,36,16 36 40 50,upstream search,55,32,
+52,21,16 21 40 52 86,local certificate,81,41,
+54,52,16 40 52 54,upstream search,73,37,
+58,,,unresolved here,55,33,3 5 7 9 17
+60,,,unresolved here,69,39,3 5 7
+62,,,unresolved here,69,37,3 5 7
+66,,,unresolved here,55,34,3 5 9
+70,21,16 21 40 68 70,local certificate,81,41,
+74,,,unresolved here,55,35,3 5 7 9
+76,,,unresolved here,73,41,3 5 7 9
+78,,,unresolved here,69,39,3 5 7
+82,,,unresolved here,55,36,3 5 7 9
+90,,,unresolved here,57,37,3 5 7 9
+92,,,unresolved here,81,43,3 5 7 9
+94,,,unresolved here,73,41,3 5 7 9 27
+98,,,unresolved here,61,38,3 5 7 9
+106,,,unresolved here,65,39,3 5 7 9
+110,,,unresolved here,81,43,3 5 7 9 27 35
+114,,,unresolved here,69,40,3 5 7 9
+122,,,unresolved here,73,41,3 5 7 9 27
+130,,,unresolved here,69,41,3 5 7 9
+138,,,unresolved here,81,43,3 5 7 9 27 35
+146,,,unresolved here,69,42,3 5 7 9
+162,,,unresolved here,73,43,3 5 7 9 27
+178,,,unresolved here,81,44,3 5 7 9 27 35

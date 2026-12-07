@@ -1,0 +1,76 @@
+{
+  "checked_P": [
+    {
+      "test": 145,
+      "witness": 82,
+      "raw": 0,
+      "F": 251,
+      "genus": 128
+    },
+    {
+      "test": 135,
+      "witness": 185,
+      "raw": 0,
+      "F": 278,
+      "genus": 160
+    },
+    {
+      "test": 153,
+      "witness": 287,
+      "raw": 0,
+      "F": 311,
+      "genus": 193
+    },
+    {
+      "test": 143,
+      "witness": 377,
+      "raw": 0,
+      "F": 401,
+      "genus": 212
+    },
+    {
+      "test": 306,
+      "witness": 159,
+      "raw": 0,
+      "F": 449,
+      "genus": 231
+    },
+    {
+      "test": 270,
+      "witness": 315,
+      "raw": 0,
+      "F": 593,
+      "genus": 303
+    },
+    {
+      "test": 286,
+      "witness": 565,
+      "raw": 0,
+      "F": 855,
+      "genus": 432
+    },
+    {
+      "test": 290,
+      "witness": 575,
+      "raw": 0,
+      "F": 861,
+      "genus": 437
+    }
+  ],
+  "interval_odd": [
+    {
+      "fourth": 283,
+      "winning_reply": 149,
+      "raw": 0,
+      "F": 322,
+      "genus": 197
+    },
+    {
+      "fourth": 287,
+      "winning_reply": 214,
+      "raw": 0,
+      "F": 525,
+      "genus": 265
+    }
+  ]
+}

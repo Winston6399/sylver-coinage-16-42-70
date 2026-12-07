@@ -1,0 +1,74 @@
+[
+  {
+    "second": 38,
+    "third": 77,
+    "reply": 34,
+    "key": [
+      16,
+      34,
+      38,
+      77
+    ],
+    "in_unfinished_october": true,
+    "public_target": "?",
+    "pair_implication": null,
+    "direct_cache": null,
+    "frozen": null,
+    "in_local_opening_tables": [],
+    "indexed_parent": "?",
+    "separate_campaign_parent": "N"
+  },
+  {
+    "second": 54,
+    "third": 61,
+    "reply": 8,
+    "key": [
+      8,
+      54,
+      61
+    ],
+    "in_unfinished_october": true,
+    "public_target": "?",
+    "pair_implication": null,
+    "direct_cache": null,
+    "frozen": null,
+    "in_local_opening_tables": [],
+    "indexed_parent": "?"
+  },
+  {
+    "second": 98,
+    "third": 45,
+    "reply": 12,
+    "key": [
+      12,
+      16,
+      45,
+      98
+    ],
+    "in_unfinished_october": true,
+    "public_target": "?",
+    "pair_implication": null,
+    "direct_cache": null,
+    "frozen": null,
+    "in_local_opening_tables": [],
+    "indexed_parent": "?"
+  },
+  {
+    "second": 106,
+    "third": 43,
+    "reply": 12,
+    "key": [
+      12,
+      16,
+      43,
+      106
+    ],
+    "in_unfinished_october": true,
+    "public_target": "?",
+    "pair_implication": null,
+    "direct_cache": null,
+    "frozen": null,
+    "in_local_opening_tables": [],
+    "indexed_parent": "?"
+  }
+]

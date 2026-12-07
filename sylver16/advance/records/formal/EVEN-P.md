@@ -1,0 +1,9 @@
+# The Lean interface for the position {16,30,38,40,58}
+
+[EvenP.lean](EvenP.lean) gives a kernel-checked reduction from the original inductive game predicate `PPos` to 29 finite P destinations and the classical two positions $\{4,6\}$ and $\{8,14\}$. The theorem `Sylver.EvenP.from_finite_and_classic` takes these three explicit arguments and yields `PPos (Rep [16,30,38,40,58])`.
+
+The proof verifies the mask of $\langle8,15,19,20,29\rangle$ by the coin-sum recurrence, its symmetry and its Frobenius number 41. Every even legal move is twice one of its 21 positive gaps. Every odd safe move that belongs to the half monoid gives a symmetric position, by the two-row gluing proof, with greatest gap $t+82$. Choosing 3 allows the terminal response 2. This leaves 10 odd moves. The proof checks the legality of all 31 responses to those even and odd obligations. Of their destinations, two simplify to the classical pairs and 29 are finite. Each response and each remaining premise is listed directly in the source.
+
+The independent replay uses [long_p.py](../../theory/period/long_p.py) and its [P archive](../../theory/period/long-p.gz). It checks concrete finite outcomes. The source file above treats these outcomes as arguments to the theorem. The binary proof tree has not been checked in the original `PPos` encoding by the Lean kernel. The program also independently handles the two classical pairs.
+
+For reproducibility, build the earlier project's `Model` and `Terminal` modules under Lean 4.24.0. Set `LEAN_PATH` to their build directory and run `lean EvenP.lean`. The five declarations `half_invariants`, `from_finite_N`, `from_finite_P`, `from_finite_and_classic` and `table_sizes` were audited with `#print axioms`. The first four use `propext`, `Classical.choice` and `Quot.sound`. The table sizes use no axioms.

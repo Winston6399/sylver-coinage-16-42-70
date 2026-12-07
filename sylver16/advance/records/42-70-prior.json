@@ -1,0 +1,1476 @@
+{
+  "keys": 20479,
+  "rows": [
+    {
+      "coins": [
+        16,
+        42,
+        70
+      ],
+      "key": [
+        16,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        3
+      ],
+      "key": [
+        3,
+        16
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": true,
+      "public_wins": [
+        2
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        5
+      ],
+      "key": [
+        5,
+        16
+      ],
+      "cache": "N",
+      "frozen": "N",
+      "scan_P": false,
+      "scan_N": true,
+      "public_wins": [
+        18
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        7
+      ],
+      "key": [
+        7,
+        16
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        6
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        9
+      ],
+      "key": [
+        9,
+        16,
+        42
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        10
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        11
+      ],
+      "key": [
+        11,
+        16,
+        42
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        13
+      ],
+      "key": [
+        13,
+        16,
+        70
+      ],
+      "cache": "N",
+      "frozen": "N",
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        53,
+        89
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        15
+      ],
+      "key": [
+        15,
+        16,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        17
+      ],
+      "key": [
+        16,
+        17,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        19
+      ],
+      "key": [
+        16,
+        19,
+        42
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        23
+      ],
+      "key": [
+        16,
+        23,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        25
+      ],
+      "key": [
+        16,
+        25,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        27
+      ],
+      "key": [
+        16,
+        27,
+        42
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        31
+      ],
+      "key": [
+        16,
+        31,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        33
+      ],
+      "key": [
+        16,
+        33,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        39
+      ],
+      "key": [
+        16,
+        39,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        41
+      ],
+      "key": [
+        16,
+        41,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        47
+      ],
+      "key": [
+        16,
+        42,
+        47,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        49
+      ],
+      "key": [
+        16,
+        42,
+        49,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        55
+      ],
+      "key": [
+        16,
+        42,
+        55,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        57
+      ],
+      "key": [
+        16,
+        42,
+        57,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        65
+      ],
+      "key": [
+        16,
+        42,
+        65,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        73
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        73
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        81
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        81
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        89
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        89
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        13
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        97
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        97
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        2
+      ],
+      "key": [
+        2
+      ],
+      "cache": null,
+      "frozen": "N",
+      "scan_P": false,
+      "scan_N": true,
+      "public_wins": [
+        3
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        4
+      ],
+      "key": [
+        4,
+        42
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        6
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        6
+      ],
+      "key": [
+        6,
+        16
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": true,
+      "public_wins": [
+        4,
+        7
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        8
+      ],
+      "key": [
+        8,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        14
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        10
+      ],
+      "key": [
+        10,
+        16
+      ],
+      "cache": null,
+      "frozen": "N",
+      "scan_P": false,
+      "scan_N": true,
+      "public_wins": [
+        9,
+        24
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        12
+      ],
+      "key": [
+        12,
+        16,
+        42
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        14,
+        18
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        14
+      ],
+      "key": [
+        14,
+        16
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        8,
+        12
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        18
+      ],
+      "key": [
+        16,
+        18,
+        42
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        5,
+        12
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        20
+      ],
+      "key": [
+        16,
+        20,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        22
+      ],
+      "key": [
+        16,
+        22,
+        42
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        68
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        24
+      ],
+      "key": [
+        16,
+        24,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        10
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        26
+      ],
+      "key": [
+        16,
+        26,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        28
+      ],
+      "key": [
+        16,
+        28,
+        42
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        40
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        30
+      ],
+      "key": [
+        16,
+        30,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        34
+      ],
+      "key": [
+        16,
+        34,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        36
+      ],
+      "key": [
+        16,
+        36,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        38
+      ],
+      "key": [
+        16,
+        38,
+        42
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        40
+      ],
+      "key": [
+        16,
+        40,
+        42,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        28
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        44
+      ],
+      "key": [
+        16,
+        42,
+        44,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        46
+      ],
+      "key": [
+        16,
+        42,
+        46,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        50
+      ],
+      "key": [
+        16,
+        42,
+        50,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        52
+      ],
+      "key": [
+        16,
+        42,
+        52,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        54
+      ],
+      "key": [
+        16,
+        42,
+        54
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        56
+      ],
+      "key": [
+        16,
+        42,
+        56,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        60
+      ],
+      "key": [
+        16,
+        42,
+        60,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        62
+      ],
+      "key": [
+        16,
+        42,
+        62,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        66
+      ],
+      "key": [
+        16,
+        42,
+        66,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        68
+      ],
+      "key": [
+        16,
+        42,
+        68,
+        70
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": [
+        22
+      ]
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        72
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        72
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        76
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        76
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        78
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        78
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        82
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        82
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        88
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        88
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        92
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        92
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        94
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        94
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        98
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        98
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        104
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        104
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        108
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        108
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        110
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        110
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        114
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        114
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        120
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        120
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        124
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        124
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        130
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        130
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        136
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        136
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        146
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        146
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        152
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        152
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        162
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        162
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        178
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        178
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        70,
+        194
+      ],
+      "key": [
+        16,
+        42,
+        70,
+        194
+      ],
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_wins": []
+    }
+  ],
+  "distinct_atlas_P": 36,
+  "atlas_P_hits": [
+    [
+      2,
+      3
+    ],
+    [
+      5,
+      16,
+      18
+    ],
+    [
+      6,
+      7,
+      16
+    ],
+    [
+      9,
+      10,
+      16
+    ],
+    [
+      13,
+      16,
+      53,
+      70
+    ],
+    [
+      13,
+      16,
+      70,
+      89
+    ]
+  ]
+}

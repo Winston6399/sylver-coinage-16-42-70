@@ -1,0 +1,63 @@
+{
+  "checked": [
+    {
+      "half": 2503141687038,
+      "half_generators": [
+        8,
+        21,
+        28,
+        35,
+        39,
+        46
+      ],
+      "odd_win": 111,
+      "genus": 29,
+      "F": 41
+    },
+    {
+      "half": 4523763943014142,
+      "half_generators": [
+        8,
+        21,
+        35,
+        39,
+        46,
+        49
+      ],
+      "odd_win": 105,
+      "genus": 33,
+      "F": 52
+    },
+    {
+      "half": 144698285097934590,
+      "half_generators": [
+        8,
+        13,
+        35,
+        46
+      ],
+      "odd_win": 155,
+      "genus": 31,
+      "F": 57
+    },
+    {
+      "half": 149201901972291326,
+      "half_generators": [
+        8,
+        21,
+        35,
+        39,
+        46,
+        65
+      ],
+      "odd_win": 133,
+      "genus": 35,
+      "F": 57
+    }
+  ],
+  "common_halves": 5374,
+  "common_profiles": 39399736,
+  "through": 133,
+  "extra_through": 155,
+  "outcome": "P"
+}

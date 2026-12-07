@@ -1,0 +1,546 @@
+{
+  "coins": [
+    16,
+    42,
+    62,
+    82
+  ],
+  "rows": {
+    "2": {
+      "wins": [
+        3
+      ],
+      "complete": true,
+      "odd_cutoff": 3,
+      "through": 3,
+      "unknown_even": []
+    },
+    "3": {
+      "wins": [
+        2
+      ],
+      "complete": true,
+      "legal": 14
+    },
+    "4": {
+      "wins": [
+        6
+      ],
+      "complete": true,
+      "odd_cutoff": 19,
+      "through": 19,
+      "unknown_even": []
+    },
+    "5": {
+      "wins": [
+        18
+      ],
+      "complete": true,
+      "legal": 29
+    },
+    "6": {
+      "wins": [
+        4,
+        7
+      ],
+      "complete": true,
+      "odd_cutoff": 17,
+      "through": 17,
+      "unknown_even": []
+    },
+    "7": {
+      "wins": [
+        6,
+        15
+      ],
+      "complete": true,
+      "legal": 42
+    },
+    "8": {
+      "wins": [
+        14,
+        459
+      ],
+      "complete": true,
+      "odd_cutoff": 535,
+      "through": 535,
+      "unknown_even": []
+    },
+    "9": {
+      "wins": [
+        10,
+        31
+      ],
+      "complete": true,
+      "legal": 39
+    },
+    "10": {
+      "wins": [
+        9,
+        24
+      ],
+      "complete": true,
+      "odd_cutoff": 33,
+      "through": 33,
+      "unknown_even": []
+    },
+    "11": {
+      "wins": [
+        83
+      ],
+      "complete": true,
+      "legal": 48
+    },
+    "12": {
+      "wins": [
+        14,
+        18,
+        41
+      ],
+      "complete": true,
+      "odd_cutoff": 91,
+      "through": 91,
+      "unknown_even": []
+    },
+    "13": {
+      "wins": [
+        41,
+        79
+      ],
+      "complete": true,
+      "legal": 67
+    },
+    "14": {
+      "wins": [
+        8,
+        12,
+        45,
+        47,
+        97
+      ],
+      "complete": true,
+      "odd_cutoff": 113,
+      "through": 113,
+      "unknown_even": []
+    },
+    "15": {
+      "wins": [
+        7
+      ],
+      "complete": true,
+      "legal": 58
+    },
+    "17": {
+      "wins": [
+        61,
+        86
+      ],
+      "complete": true,
+      "legal": 61
+    },
+    "18": {
+      "wins": [
+        5,
+        12,
+        27
+      ],
+      "complete": true,
+      "odd_cutoff": 29,
+      "through": 29,
+      "unknown_even": []
+    },
+    "19": {
+      "wins": [
+        25,
+        27
+      ],
+      "complete": true,
+      "legal": 62
+    },
+    "20": {
+      "wins": [
+        25
+      ],
+      "complete": true,
+      "odd_cutoff": 79,
+      "through": 79,
+      "unknown_even": []
+    },
+    "22": {
+      "wins": [
+        117,
+        131,
+        167
+      ],
+      "complete": true,
+      "odd_cutoff": 189,
+      "through": 189,
+      "unknown_even": []
+    },
+    "23": {
+      "wins": [
+        31,
+        40,
+        83
+      ],
+      "complete": true,
+      "legal": 74
+    },
+    "24": {
+      "wins": [
+        10,
+        47,
+        51
+      ],
+      "complete": true,
+      "odd_cutoff": 139,
+      "through": 139,
+      "unknown_even": []
+    },
+    "25": {
+      "wins": [
+        19,
+        20
+      ],
+      "complete": true,
+      "legal": 75
+    },
+    "26": {
+      "wins": [
+        27,
+        72
+      ],
+      "complete": true,
+      "odd_cutoff": 119,
+      "through": 119,
+      "unknown_even": []
+    },
+    "27": {
+      "wins": [
+        18,
+        19,
+        26,
+        29
+      ],
+      "complete": true,
+      "legal": 72
+    },
+    "28": {
+      "wins": [
+        73
+      ],
+      "complete": true,
+      "odd_cutoff": 141,
+      "through": 141,
+      "unknown_even": []
+    },
+    "30": {
+      "wins": [
+        36,
+        41,
+        79,
+        81
+      ],
+      "complete": true,
+      "odd_cutoff": 127,
+      "through": 127,
+      "unknown_even": []
+    },
+    "33": {
+      "wins": [
+        59,
+        89
+      ],
+      "complete": true,
+      "legal": 85
+    },
+    "34": {
+      "wins": [
+        47,
+        101
+      ],
+      "complete": true,
+      "odd_cutoff": 135,
+      "through": 135,
+      "unknown_even": []
+    },
+    "35": {
+      "wins": [
+        44
+      ],
+      "complete": true,
+      "legal": 80
+    },
+    "36": {
+      "wins": [
+        30,
+        81,
+        107,
+        141,
+        151
+      ],
+      "complete": true,
+      "odd_cutoff": 183,
+      "through": 183,
+      "unknown_even": []
+    },
+    "38": {
+      "wins": [
+        123
+      ],
+      "complete": true,
+      "odd_cutoff": 211,
+      "through": 211,
+      "unknown_even": []
+    },
+    "40": {
+      "wins": [
+        23
+      ],
+      "complete": true,
+      "odd_cutoff": 99,
+      "through": 99,
+      "unknown_even": []
+    },
+    "43": {
+      "wins": [
+        47,
+        57,
+        76,
+        77
+      ],
+      "complete": true,
+      "legal": 86
+    },
+    "44": {
+      "wins": [
+        21,
+        35
+      ],
+      "complete": true,
+      "odd_cutoff": 93,
+      "through": 93,
+      "unknown_even": []
+    },
+    "46": {
+      "wins": [
+        557
+      ],
+      "complete": true,
+      "odd_cutoff": 675,
+      "through": 675,
+      "unknown_even": []
+    },
+    "50": {
+      "wins": [
+        81
+      ],
+      "complete": true,
+      "odd_cutoff": 199,
+      "through": 199,
+      "unknown_even": []
+    },
+    "51": {
+      "wins": [
+        24,
+        39
+      ],
+      "complete": true,
+      "legal": 92
+    },
+    "52": {
+      "wins": [
+        45,
+        53
+      ],
+      "complete": true,
+      "odd_cutoff": 163,
+      "through": 163,
+      "unknown_even": []
+    },
+    "54": {
+      "wins": [
+        137,
+        147
+      ],
+      "complete": true,
+      "odd_cutoff": 229,
+      "through": 229,
+      "unknown_even": []
+    },
+    "56": {
+      "wins": [
+        109,
+        121,
+        127
+      ],
+      "complete": true,
+      "odd_cutoff": 217,
+      "through": 217,
+      "unknown_even": []
+    },
+    "59": {
+      "wins": [
+        33,
+        71
+      ],
+      "complete": true,
+      "legal": 98
+    },
+    "60": {
+      "wins": [
+        107,
+        141
+      ],
+      "complete": true,
+      "odd_cutoff": 195,
+      "through": 195,
+      "unknown_even": []
+    },
+    "66": {
+      "wins": [
+        753
+      ],
+      "complete": true,
+      "odd_cutoff": 887,
+      "through": 887,
+      "unknown_even": []
+    },
+    "67": {
+      "wins": [
+        101
+      ],
+      "complete": true,
+      "legal": 104
+    },
+    "68": {
+      "wins": [
+        397,
+        447
+      ],
+      "complete": true,
+      "odd_cutoff": 531,
+      "through": 531,
+      "unknown_even": []
+    },
+    "70": {
+      "wins": [
+        91,
+        113
+      ],
+      "complete": true,
+      "odd_cutoff": 199,
+      "through": 199,
+      "unknown_even": []
+    },
+    "72": {
+      "wins": [
+        26,
+        77,
+        99,
+        185
+      ],
+      "complete": true,
+      "odd_cutoff": 195,
+      "through": 195,
+      "unknown_even": []
+    },
+    "75": {
+      "wins": [
+        135
+      ],
+      "complete": true,
+      "legal": 110
+    },
+    "76": {
+      "wins": [
+        43
+      ],
+      "complete": true,
+      "odd_cutoff": 131,
+      "through": 131,
+      "unknown_even": []
+    },
+    "86": {
+      "wins": [
+        17
+      ],
+      "complete": true,
+      "odd_cutoff": 105,
+      "through": 105,
+      "unknown_even": []
+    },
+    "88": {
+      "wins": [
+        253
+      ],
+      "complete": true,
+      "odd_cutoff": 387,
+      "through": 387,
+      "unknown_even": []
+    },
+    "92": {
+      "wins": [
+        149,
+        155
+      ],
+      "complete": true,
+      "odd_cutoff": 267,
+      "through": 267,
+      "unknown_even": []
+    },
+    "102": {
+      "wins": [
+        189,
+        195
+      ],
+      "complete": true,
+      "odd_cutoff": 297,
+      "through": 297,
+      "unknown_even": []
+    },
+    "108": {
+      "wins": [
+        87,
+        153
+      ],
+      "complete": true,
+      "odd_cutoff": 221,
+      "through": 221,
+      "unknown_even": []
+    },
+    "118": {
+      "wins": [
+        133,
+        145,
+        173
+      ],
+      "complete": true,
+      "odd_cutoff": 241,
+      "through": 241,
+      "unknown_even": []
+    },
+    "134": {
+      "wins": [
+        161
+      ],
+      "complete": true,
+      "odd_cutoff": 279,
+      "through": 279,
+      "unknown_even": []
+    },
+    "150": {
+      "wins": [
+        201,
+        215,
+        227
+      ],
+      "complete": true,
+      "odd_cutoff": 335,
+      "through": 335,
+      "unknown_even": []
+    }
+  },
+  "complete_rows": 57,
+  "odd_rows": 19
+}

@@ -1,0 +1,225 @@
+{
+  "coins": [
+    16,
+    40,
+    68,
+    86
+  ],
+  "half": 621397945699990283389697790,
+  "even": {
+    "2": {
+      "computed_odd": 3,
+      "ledger_reply": 3
+    },
+    "4": {
+      "computed_odd": null,
+      "ledger_reply": 6
+    },
+    "6": {
+      "computed_odd": 7,
+      "ledger_reply": 4
+    },
+    "8": {
+      "computed_odd": null,
+      "ledger_reply": 14
+    },
+    "10": {
+      "computed_odd": 9,
+      "ledger_reply": 9
+    },
+    "12": {
+      "computed_odd": null,
+      "ledger_reply": 14
+    },
+    "14": {
+      "computed_odd": 9,
+      "ledger_reply": 8
+    },
+    "18": {
+      "computed_odd": 5,
+      "ledger_reply": 5
+    },
+    "20": {
+      "computed_odd": null,
+      "ledger_reply": 34
+    },
+    "22": {
+      "computed_odd": 15,
+      "ledger_reply": 12
+    },
+    "24": {
+      "computed_odd": null,
+      "ledger_reply": 10
+    },
+    "26": {
+      "computed_odd": 11,
+      "ledger_reply": 11
+    },
+    "28": {
+      "computed_odd": null,
+      "ledger_reply": 38
+    },
+    "30": {
+      "computed_odd": 17,
+      "ledger_reply": 17
+    },
+    "34": {
+      "computed_odd": 79,
+      "ledger_reply": 20
+    },
+    "36": {
+      "computed_odd": null,
+      "ledger_reply": 50
+    },
+    "38": {
+      "computed_odd": 79,
+      "ledger_reply": 28
+    },
+    "42": {
+      "computed_odd": 41,
+      "ledger_reply": 28
+    },
+    "44": {
+      "computed_odd": 33,
+      "ledger_reply": 33
+    },
+    "46": {
+      "computed_odd": 19,
+      "ledger_reply": 20
+    },
+    "50": {
+      "computed_odd": 61,
+      "ledger_reply": 36
+    },
+    "52": {
+      "computed_odd": 21,
+      "ledger_reply": 21
+    },
+    "54": {
+      "computed_odd": null,
+      "ledger_reply": 52
+    },
+    "58": {
+      "computed_odd": 87,
+      "ledger_reply": 87
+    },
+    "60": {
+      "computed_odd": 127,
+      "ledger_reply": 127
+    },
+    "62": {
+      "computed_odd": 85,
+      "ledger_reply": 85
+    },
+    "66": {
+      "computed_odd": 515,
+      "ledger_reply": 515
+    },
+    "70": {
+      "computed_odd": 21,
+      "ledger_reply": 21
+    },
+    "74": {
+      "computed_odd": 91,
+      "ledger_reply": 91
+    },
+    "76": {
+      "computed_odd": 83,
+      "ledger_reply": 83
+    },
+    "78": {
+      "computed_odd": 83,
+      "ledger_reply": 83
+    },
+    "82": {
+      "computed_odd": 53,
+      "ledger_reply": 53
+    },
+    "90": {
+      "computed_odd": 89,
+      "ledger_reply": 89
+    },
+    "92": {
+      "computed_odd": 645,
+      "ledger_reply": null
+    },
+    "94": {
+      "computed_odd": 189,
+      "ledger_reply": null
+    },
+    "98": {
+      "computed_odd": 261,
+      "ledger_reply": null
+    },
+    "106": {
+      "computed_odd": 199,
+      "ledger_reply": null
+    },
+    "110": {
+      "computed_odd": 277,
+      "ledger_reply": null
+    },
+    "114": {
+      "computed_odd": 67,
+      "ledger_reply": 67
+    },
+    "122": {
+      "computed_odd": 109,
+      "ledger_reply": 109
+    },
+    "130": {
+      "computed_odd": 59,
+      "ledger_reply": 59
+    },
+    "138": {
+      "computed_odd": 271,
+      "ledger_reply": null
+    },
+    "146": {
+      "computed_odd": 317,
+      "ledger_reply": null
+    },
+    "162": {
+      "computed_odd": 137,
+      "ledger_reply": null
+    },
+    "178": {
+      "computed_odd": 139,
+      "ledger_reply": null
+    }
+  },
+  "exceptional_odd": {
+    "3": 2,
+    "5": 18,
+    "7": 6,
+    "9": 10,
+    "11": 26,
+    "13": 18,
+    "15": 22,
+    "17": 27,
+    "19": 26,
+    "21": 52,
+    "23": 145,
+    "25": 46,
+    "27": 17,
+    "29": 71,
+    "31": 30,
+    "33": 44,
+    "35": 39,
+    "37": 41,
+    "39": 35,
+    "41": 11,
+    "45": 11,
+    "47": 51,
+    "49": 22,
+    "53": 82,
+    "55": 42,
+    "57": 155,
+    "61": 50,
+    "65": 141,
+    "69": 111,
+    "73": 50,
+    "81": 114,
+    "89": 90
+  }
+}

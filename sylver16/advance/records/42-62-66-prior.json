@@ -1,0 +1,165 @@
+{
+  "indexed": 20479,
+  "rows": [
+    {
+      "coins": [
+        16,
+        42,
+        66
+      ],
+      "canonical": [
+        16,
+        42,
+        66
+      ],
+      "shared_cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_P": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        66,
+        267
+      ],
+      "canonical": [
+        16,
+        42,
+        66,
+        267
+      ],
+      "shared_cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_P": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        66,
+        321
+      ],
+      "canonical": [
+        16,
+        42,
+        66,
+        321
+      ],
+      "shared_cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_P": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        62
+      ],
+      "canonical": [
+        16,
+        42,
+        62
+      ],
+      "shared_cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_P": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        52,
+        62
+      ],
+      "canonical": [
+        16,
+        42,
+        52,
+        62
+      ],
+      "shared_cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_P": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        52,
+        62,
+        108,
+        743
+      ],
+      "canonical": [
+        16,
+        42,
+        52,
+        62,
+        108,
+        743
+      ],
+      "shared_cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_P": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        62,
+        35
+      ],
+      "canonical": [
+        16,
+        35,
+        42,
+        62
+      ],
+      "shared_cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_P": false,
+      "public_wins": []
+    },
+    {
+      "coins": [
+        16,
+        42,
+        62,
+        43
+      ],
+      "canonical": [
+        16,
+        42,
+        43,
+        62
+      ],
+      "shared_cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_P": false,
+      "public_wins": []
+    }
+  ]
+}

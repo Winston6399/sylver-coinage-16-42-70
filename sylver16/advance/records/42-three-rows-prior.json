@@ -1,0 +1,173 @@
+[
+  {
+    "third": 42,
+    "reply": 36,
+    "key": [
+      16,
+      36,
+      38,
+      42
+    ],
+    "r38_witness": false,
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false
+  },
+  {
+    "third": 42,
+    "reply": 50,
+    "key": [
+      16,
+      38,
+      42,
+      50
+    ],
+    "r38_witness": false,
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false
+  },
+  {
+    "third": 42,
+    "reply": 233,
+    "key": [
+      16,
+      38,
+      42,
+      233
+    ],
+    "r38_witness": true,
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false
+  },
+  {
+    "third": 42,
+    "reply": 279,
+    "key": [
+      16,
+      38,
+      42,
+      279
+    ],
+    "r38_witness": false,
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false
+  },
+  {
+    "third": 50,
+    "reply": 42,
+    "key": [
+      16,
+      38,
+      42,
+      50
+    ],
+    "r38_witness": false,
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false
+  },
+  {
+    "third": 50,
+    "reply": 44,
+    "key": [
+      16,
+      38,
+      44,
+      50
+    ],
+    "r38_witness": false,
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false
+  },
+  {
+    "third": 50,
+    "reply": 62,
+    "key": [
+      16,
+      38,
+      50,
+      62
+    ],
+    "r38_witness": false,
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false
+  },
+  {
+    "third": 50,
+    "reply": 79,
+    "key": [
+      16,
+      38,
+      50,
+      79
+    ],
+    "r38_witness": true,
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false
+  },
+  {
+    "third": 50,
+    "reply": 81,
+    "key": [
+      16,
+      38,
+      50,
+      81
+    ],
+    "r38_witness": false,
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false
+  },
+  {
+    "base": [
+      16,
+      42,
+      50
+    ],
+    "reply": 38,
+    "key": [
+      16,
+      38,
+      42,
+      50
+    ],
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false
+  },
+  {
+    "base": [
+      16,
+      42,
+      50
+    ],
+    "reply": 297,
+    "key": [
+      16,
+      42,
+      50,
+      297
+    ],
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false
+  }
+]

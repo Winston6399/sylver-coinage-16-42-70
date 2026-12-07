@@ -1,0 +1,38 @@
+{
+  "262": {
+    "frobenius_half": 143,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "266": {
+    "frobenius_half": 145,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "270": {
+    "frobenius_half": 147,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12
+    ],
+    "proves_N": true
+  },
+  "274": {
+    "frobenius_half": 149,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12
+    ],
+    "proves_N": true
+  }
+}

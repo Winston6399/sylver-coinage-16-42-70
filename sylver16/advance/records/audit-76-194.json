@@ -1,0 +1,199 @@
+{
+  "base76": {
+    "4": {
+      "reply": 6,
+      "minimal_generators": [
+        4,
+        6
+      ]
+    },
+    "8": {
+      "reply": 12,
+      "minimal_generators": [
+        8,
+        12
+      ]
+    },
+    "12": {
+      "reply": 8,
+      "minimal_generators": [
+        8,
+        12
+      ]
+    },
+    "20": {
+      "reply": 34,
+      "minimal_generators": [
+        16,
+        20,
+        34
+      ]
+    },
+    "24": {
+      "reply": 10,
+      "minimal_generators": [
+        10,
+        16,
+        24
+      ]
+    },
+    "28": {
+      "reply": 34,
+      "minimal_generators": [
+        16,
+        28,
+        34,
+        40
+      ]
+    },
+    "36": {
+      "reply": 50,
+      "minimal_generators": [
+        16,
+        36,
+        40,
+        50
+      ]
+    },
+    "44": {
+      "reply": 30,
+      "minimal_generators": [
+        16,
+        30,
+        40,
+        44
+      ]
+    },
+    "60": {
+      "reply": 82,
+      "minimal_generators": [
+        16,
+        40,
+        60,
+        82
+      ]
+    }
+  },
+  "uniform76": {
+    "4": {
+      "reply": 6,
+      "minimal_generators": [
+        4,
+        6
+      ]
+    },
+    "8": {
+      "reply": 14,
+      "minimal_generators": [
+        8,
+        14
+      ]
+    },
+    "12": {
+      "reply": 14,
+      "minimal_generators": [
+        12,
+        14,
+        16
+      ]
+    },
+    "20": {
+      "reply": 34,
+      "minimal_generators": [
+        16,
+        20,
+        34
+      ]
+    },
+    "24": {
+      "reply": 10,
+      "minimal_generators": [
+        10,
+        16,
+        24
+      ]
+    },
+    "28": {
+      "reply": 34,
+      "minimal_generators": [
+        16,
+        28,
+        34,
+        40
+      ]
+    },
+    "36": {
+      "reply": 50,
+      "minimal_generators": [
+        16,
+        36,
+        40,
+        50
+      ],
+      "alternate_58": [
+        16,
+        36,
+        40,
+        58
+      ]
+    },
+    "44": {
+      "reply": 30,
+      "minimal_generators": [
+        16,
+        30,
+        40,
+        44
+      ]
+    },
+    "60": {
+      "reply": 82,
+      "minimal_generators": [
+        16,
+        40,
+        60,
+        82
+      ],
+      "alternate_54_local": [
+        16,
+        40,
+        54,
+        60
+      ]
+    }
+  },
+  "high_replies": {
+    "190": {
+      "first_odd": 10581,
+      "canonical": [
+        16,
+        20,
+        28,
+        190,
+        10581
+      ],
+      "parent_direct": null,
+      "target_direct": null,
+      "target_old_P": false,
+      "target_old_N": false,
+      "older_pair_implication": null,
+      "known_replies": []
+    },
+    "194": {
+      "first_odd": 12133,
+      "canonical": [
+        16,
+        20,
+        28,
+        194,
+        12133
+      ],
+      "parent_direct": null,
+      "target_direct": null,
+      "target_old_P": false,
+      "target_old_N": false,
+      "older_pair_implication": null,
+      "known_replies": []
+    }
+  }
+}

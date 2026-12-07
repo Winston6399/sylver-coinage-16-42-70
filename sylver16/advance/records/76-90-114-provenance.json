@@ -1,0 +1,51 @@
+[
+  {
+    "e": 90,
+    "w": 39,
+    "half_generators": [
+      8,
+      20,
+      38,
+      45,
+      39
+    ],
+    "half_gap_mask": 148071432489729790,
+    "through": 39,
+    "available_sources": [
+      "advance-actual-76-78.sqlite"
+    ]
+  },
+  {
+    "e": 114,
+    "w": 23,
+    "half_generators": [
+      8,
+      20,
+      38,
+      57,
+      23
+    ],
+    "half_gap_mask": 10738029978124030,
+    "through": 23,
+    "available_sources": [
+      "advance-actual-76-78.sqlite",
+      "advance-actual-76-86.sqlite"
+    ]
+  },
+  {
+    "e": 114,
+    "w": 31,
+    "half_generators": [
+      8,
+      20,
+      38,
+      57,
+      31
+    ],
+    "half_gap_mask": 2316589835293228798,
+    "through": 31,
+    "available_sources": [
+      "advance-actual-76-78.sqlite"
+    ]
+  }
+]

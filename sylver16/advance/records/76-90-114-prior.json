@@ -1,0 +1,53 @@
+[
+  {
+    "e": 90,
+    "w": 39,
+    "key": [
+      16,
+      39,
+      40,
+      76,
+      90
+    ],
+    "F": 153,
+    "genus": 93,
+    "cache": null,
+    "frozen": null,
+    "scan": false,
+    "union": false
+  },
+  {
+    "e": 114,
+    "w": 23,
+    "key": [
+      16,
+      23,
+      40,
+      76,
+      114
+    ],
+    "F": 129,
+    "genus": 79,
+    "cache": null,
+    "frozen": null,
+    "scan": false,
+    "union": false
+  },
+  {
+    "e": 114,
+    "w": 31,
+    "key": [
+      16,
+      31,
+      40,
+      76,
+      114
+    ],
+    "F": 153,
+    "genus": 89,
+    "cache": null,
+    "frozen": null,
+    "scan": false,
+    "union": false
+  }
+]

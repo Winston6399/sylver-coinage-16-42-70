@@ -1,0 +1,211 @@
+{
+  "base": [
+    16,
+    20
+  ],
+  "scale": 4,
+  "normalized_F": 11,
+  "winning": [
+    34,
+    46
+  ],
+  "exceptions": [
+    {
+      "move": 2,
+      "reason": "half recurrence",
+      "reply": 3,
+      "destination": [
+        2,
+        3
+      ]
+    },
+    {
+      "move": 3,
+      "reason": "catalogued P",
+      "reply": 2,
+      "destination": [
+        2,
+        3
+      ]
+    },
+    {
+      "move": 4,
+      "reason": "catalogued P",
+      "reply": 6,
+      "destination": [
+        4,
+        6
+      ]
+    },
+    {
+      "move": 6,
+      "reason": "half recurrence",
+      "reply": 7,
+      "destination": [
+        6,
+        7,
+        16
+      ]
+    },
+    {
+      "move": 7,
+      "reason": "catalogued P",
+      "reply": 6,
+      "destination": [
+        6,
+        7,
+        16
+      ]
+    },
+    {
+      "move": 8,
+      "reason": "catalogued P",
+      "reply": 12,
+      "destination": [
+        8,
+        12
+      ]
+    },
+    {
+      "move": 10,
+      "reason": "half recurrence",
+      "reply": 9,
+      "destination": [
+        9,
+        10,
+        16
+      ]
+    },
+    {
+      "move": 11,
+      "reason": "catalogued P",
+      "reply": 61,
+      "destination": [
+        11,
+        16,
+        20,
+        61
+      ]
+    },
+    {
+      "move": 12,
+      "reason": "catalogued P",
+      "reply": 8,
+      "destination": [
+        8,
+        12
+      ]
+    },
+    {
+      "move": 14,
+      "reason": "half recurrence",
+      "reply": 31,
+      "destination": [
+        14,
+        16,
+        20,
+        31
+      ]
+    },
+    {
+      "move": 18,
+      "reason": "half recurrence",
+      "reply": 5,
+      "destination": [
+        5,
+        16,
+        18
+      ]
+    },
+    {
+      "move": 22,
+      "reason": "half recurrence",
+      "reply": 19,
+      "destination": [
+        16,
+        19,
+        20,
+        22
+      ]
+    },
+    {
+      "move": 24,
+      "reason": "catalogued P",
+      "reply": 10,
+      "destination": [
+        10,
+        16,
+        24
+      ]
+    },
+    {
+      "move": 26,
+      "reason": "half recurrence",
+      "reply": 8,
+      "destination": [
+        8,
+        20,
+        26
+      ]
+    },
+    {
+      "move": 28,
+      "reason": "open"
+    },
+    {
+      "move": 30,
+      "reason": "half recurrence",
+      "reply": 8,
+      "destination": [
+        8,
+        20,
+        30
+      ]
+    },
+    {
+      "move": 38,
+      "reason": "half recurrence",
+      "reply": 13,
+      "destination": [
+        13,
+        16,
+        20,
+        38
+      ]
+    },
+    {
+      "move": 42,
+      "reason": "open"
+    },
+    {
+      "move": 44,
+      "reason": "catalogued P",
+      "reply": 13,
+      "destination": [
+        13,
+        16,
+        20,
+        44
+      ]
+    },
+    {
+      "move": 58,
+      "reason": "catalogued P",
+      "reply": 15,
+      "destination": [
+        15,
+        16,
+        20,
+        58
+      ]
+    }
+  ],
+  "open": [
+    28,
+    42
+  ],
+  "reduced_open": [
+    28
+  ],
+  "new_refutation_for_42": 25
+}

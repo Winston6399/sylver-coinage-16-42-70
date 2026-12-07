@@ -1,0 +1,64 @@
+[
+  {
+    "second": 78,
+    "fourth": 22,
+    "cutoff": 179,
+    "anchors": 89,
+    "winning": [
+      73,
+      145
+    ]
+  },
+  {
+    "second": 122,
+    "fourth": 22,
+    "cutoff": 221,
+    "anchors": 110,
+    "winning": [
+      105,
+      195
+    ]
+  },
+  {
+    "second": 138,
+    "fourth": 22,
+    "cutoff": 197,
+    "anchors": 98,
+    "winning": [
+      75
+    ]
+  },
+  {
+    "second": 70,
+    "fourth": 26,
+    "cutoff": 267,
+    "anchors": 133,
+    "winning": [
+      143,
+      145,
+      153,
+      199
+    ]
+  },
+  {
+    "second": 102,
+    "fourth": 26,
+    "cutoff": 219,
+    "anchors": 109,
+    "winning": [
+      79,
+      133
+    ]
+  },
+  {
+    "second": 166,
+    "fourth": 26,
+    "cutoff": 275,
+    "anchors": 137,
+    "winning": [
+      125,
+      187,
+      197
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "coins": [
+    16,
+    40,
+    76,
+    90,
+    39
+  ],
+  "outcome": "P",
+  "frobenius": 153,
+  "genus": 93,
+  "root_safe_moves": 92,
+  "verified_P": 3099885
+}

@@ -1,0 +1,1 @@
+{"fourth": 3, "F": 29, "even_classes": [0, 2, 4, 8, 10, 14, 20, 26], "odd_classes": [0, 5, 7, 11, 13, 17, 23, 29], "cells": 64, "distinct_boards": 22, "p_cells": [[2, 0], [2, 5], [2, 7], [2, 11], [2, 13], [2, 17], [2, 23], [2, 29]], "four_minimal_generators": [], "enumerated_boards": 0, "independent_P_nodes": 0}

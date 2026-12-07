@@ -1,0 +1,179 @@
+[
+  {
+    "odd": 3,
+    "frobenius": 29,
+    "relevant_even": 7,
+    "refuted_even_thirds": [
+      2
+    ],
+    "enumerated": 0,
+    "replayed_P": 0
+  },
+  {
+    "odd": 5,
+    "frobenius": 43,
+    "relevant_even": 12,
+    "refuted_even_thirds": [
+      18
+    ],
+    "enumerated": 267,
+    "replayed_P": 20
+  },
+  {
+    "odd": 7,
+    "frobenius": 89,
+    "relevant_even": 21,
+    "refuted_even_thirds": [
+      6
+    ],
+    "enumerated": 1978,
+    "replayed_P": 22
+  },
+  {
+    "odd": 9,
+    "frobenius": 83,
+    "relevant_even": 20,
+    "refuted_even_thirds": [
+      10
+    ],
+    "enumerated": 7568,
+    "replayed_P": 211
+  },
+  {
+    "odd": 11,
+    "frobenius": 149,
+    "relevant_even": 35,
+    "refuted_even_thirds": [
+      58
+    ],
+    "enumerated": 50368,
+    "replayed_P": 2086
+  },
+  {
+    "odd": 13,
+    "frobenius": 111,
+    "relevant_even": 26,
+    "refuted_even_thirds": [
+      20
+    ],
+    "enumerated": 84762,
+    "replayed_P": 4965
+  },
+  {
+    "odd": 15,
+    "frobenius": 161,
+    "relevant_even": 37,
+    "refuted_even_thirds": [
+      10
+    ],
+    "enumerated": 314972,
+    "replayed_P": 1221
+  },
+  {
+    "odd": 17,
+    "frobenius": 123,
+    "relevant_even": 30,
+    "refuted_even_thirds": [],
+    "enumerated": 511817,
+    "replayed_P": 30895
+  },
+  {
+    "odd": 19,
+    "frobenius": 173,
+    "relevant_even": 39,
+    "refuted_even_thirds": [
+      68
+    ],
+    "enumerated": 1468397,
+    "replayed_P": 99428
+  },
+  {
+    "odd": 21,
+    "frobenius": 135,
+    "relevant_even": 34,
+    "refuted_even_thirds": [
+      98
+    ],
+    "enumerated": 2203324,
+    "replayed_P": 122181
+  },
+  {
+    "odd": 23,
+    "frobenius": 185,
+    "relevant_even": 41,
+    "refuted_even_thirds": [
+      10
+    ],
+    "enumerated": 4946860,
+    "replayed_P": 9350
+  },
+  {
+    "odd": 25,
+    "frobenius": 159,
+    "relevant_even": 38,
+    "refuted_even_thirds": [
+      26
+    ],
+    "enumerated": 7238761,
+    "replayed_P": 244266
+  },
+  {
+    "odd": 27,
+    "frobenius": 197,
+    "relevant_even": 43,
+    "refuted_even_thirds": [
+      78
+    ],
+    "enumerated": 13650260,
+    "replayed_P": 679983
+  },
+  {
+    "odd": 29,
+    "frobenius": 187,
+    "relevant_even": 42,
+    "refuted_even_thirds": [
+      42
+    ],
+    "enumerated": 19559070,
+    "replayed_P": 896307
+  },
+  {
+    "odd": 31,
+    "frobenius": 209,
+    "relevant_even": 45,
+    "refuted_even_thirds": [
+      100,
+      114
+    ],
+    "enumerated": 32337282,
+    "replayed_P": 1540760
+  },
+  {
+    "odd": 33,
+    "frobenius": 215,
+    "relevant_even": 46,
+    "refuted_even_thirds": [],
+    "enumerated": 45518374,
+    "replayed_P": 1809426
+  },
+  {
+    "odd": 35,
+    "frobenius": 221,
+    "relevant_even": 47,
+    "refuted_even_thirds": [
+      84
+    ],
+    "enumerated": 67946303,
+    "replayed_P": 3078407
+  },
+  {
+    "odd": 37,
+    "frobenius": 227,
+    "relevant_even": 48,
+    "refuted_even_thirds": [
+      158
+    ],
+    "enumerated": 93112749,
+    "replayed_P": 4569903
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "coins": [
+    16,
+    40,
+    9
+  ],
+  "winning": [
+    10,
+    14
+  ],
+  "legal": 43,
+  "F": 87,
+  "enumerated": 6834,
+  "replayed_P": 318
+}

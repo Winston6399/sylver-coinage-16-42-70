@@ -1,0 +1,366 @@
+{
+  "total": 70,
+  "remaining": [
+    70,
+    72,
+    78,
+    86,
+    92,
+    94,
+    98,
+    102,
+    104,
+    108,
+    110,
+    118,
+    120,
+    124,
+    130,
+    134,
+    136,
+    146,
+    150,
+    152,
+    162,
+    166,
+    172,
+    178,
+    182,
+    188,
+    194,
+    198,
+    204,
+    214,
+    220,
+    230,
+    236,
+    246,
+    262,
+    278
+  ],
+  "replies": {
+    "2": {
+      "3": [
+        "overmonoid projection",
+        "pinned P union",
+        "42-column-3.json",
+        "42-even-prefix60-proof.json"
+      ]
+    },
+    "4": {
+      "6": [
+        "overmonoid projection",
+        "pinned P union",
+        "42-even-prefix60-proof.json"
+      ]
+    },
+    "6": {
+      "4": [
+        "overmonoid projection",
+        "pinned P union"
+      ],
+      "7": [
+        "overmonoid projection",
+        "pinned P union",
+        "42-column-7.json",
+        "42-even-prefix60-proof.json"
+      ]
+    },
+    "8": {
+      "14": [
+        "overmonoid projection",
+        "pinned P union",
+        "42-even-prefix60-proof.json"
+      ]
+    },
+    "10": {
+      "9": [
+        "overmonoid projection",
+        "pinned P union",
+        "42-column-9.json",
+        "42-even-prefix60-proof.json"
+      ],
+      "24": [
+        "overmonoid projection",
+        "pinned P union"
+      ]
+    },
+    "12": {
+      "14": [
+        "overmonoid projection",
+        "pinned P union",
+        "42-even-prefix60-proof.json"
+      ],
+      "18": [
+        "overmonoid projection",
+        "pinned P union"
+      ]
+    },
+    "14": {
+      "8": [
+        "overmonoid projection",
+        "pinned P union",
+        "42-even-prefix60-proof.json"
+      ],
+      "12": [
+        "overmonoid projection",
+        "pinned P union"
+      ]
+    },
+    "18": {
+      "5": [
+        "overmonoid projection",
+        "pinned P union",
+        "42-column-5.json",
+        "42-even-prefix60-proof.json"
+      ],
+      "12": [
+        "overmonoid projection",
+        "pinned P union"
+      ]
+    },
+    "20": {
+      "25": [
+        "overmonoid projection",
+        "42-column-25.json",
+        "42-even-prefix60-proof.json"
+      ]
+    },
+    "22": {
+      "68": [
+        "overmonoid projection",
+        "pinned P union",
+        "42-even-prefix60-proof.json"
+      ],
+      "127": [
+        "overmonoid projection"
+      ]
+    },
+    "24": {
+      "10": [
+        "overmonoid projection",
+        "pinned P union",
+        "42-even-prefix60-proof.json"
+      ],
+      "39": [
+        "42-column-39.json"
+      ]
+    },
+    "26": {
+      "88": [
+        "42-even-prefix60-proof.json"
+      ]
+    },
+    "28": {
+      "25": [
+        "overmonoid projection",
+        "42-column-25.json",
+        "42-even-prefix60-proof.json"
+      ],
+      "40": [
+        "overmonoid projection",
+        "pinned P union"
+      ]
+    },
+    "30": {
+      "36": [
+        "overmonoid projection"
+      ],
+      "41": [
+        "overmonoid projection",
+        "42-column-41.json",
+        "42-even-prefix60-proof.json"
+      ]
+    },
+    "34": {
+      "11": [
+        "overmonoid projection",
+        "42-column-11.json",
+        "42-even-prefix60-proof.json"
+      ]
+    },
+    "36": {
+      "30": [
+        "overmonoid projection",
+        "42-even-prefix60-proof.json"
+      ],
+      "38": [
+        "overmonoid projection"
+      ]
+    },
+    "38": {
+      "36": [
+        "overmonoid projection"
+      ],
+      "50": [
+        "overmonoid projection",
+        "42-even-prefix60-proof.json"
+      ],
+      "233": [
+        "overmonoid projection"
+      ]
+    },
+    "40": {
+      "28": [
+        "overmonoid projection",
+        "pinned P union"
+      ],
+      "52": [
+        "overmonoid projection"
+      ],
+      "23": [
+        "pinned P union",
+        "42-column-23.json",
+        "42-even-prefix60-proof.json"
+      ]
+    },
+    "44": {
+      "46": [
+        "overmonoid projection",
+        "42-even-prefix60-proof.json"
+      ],
+      "29": [
+        "42-column-29.json"
+      ]
+    },
+    "46": {
+      "44": [
+        "overmonoid projection",
+        "42-even-prefix60-proof.json"
+      ],
+      "31": [
+        "42-column-31.json"
+      ],
+      "99": [
+        "advance-o16-o16_scan3.jsonl"
+      ]
+    },
+    "50": {
+      "38": [
+        "overmonoid projection",
+        "42-even-prefix60-proof.json"
+      ],
+      "297": [
+        "overmonoid projection"
+      ]
+    },
+    "52": {
+      "40": [
+        "overmonoid projection",
+        "42-even-prefix60-proof.json"
+      ]
+    },
+    "54": {
+      "17": [
+        "overmonoid projection",
+        "42-column-17.json",
+        "42-even-prefix60-proof.json"
+      ]
+    },
+    "56": {
+      "27": [
+        "overmonoid projection",
+        "42-column-27.json",
+        "42-even-prefix60-proof.json"
+      ]
+    },
+    "60": {
+      "33": [
+        "42-column-33.json",
+        "42-even-prefix60-proof.json"
+      ],
+      "73": [
+        "advance-o16-o16_scan3.jsonl"
+      ]
+    },
+    "62": {
+      "35": [
+        "42-column-35.json"
+      ],
+      "43": [
+        "42-column-43.json"
+      ]
+    },
+    "66": {
+      "267": [
+        "42-66-layer267.json"
+      ]
+    },
+    "68": {
+      "22": [
+        "overmonoid projection",
+        "pinned P union"
+      ]
+    },
+    "70": {},
+    "72": {},
+    "76": {
+      "23": [
+        "42-column-23.json"
+      ]
+    },
+    "78": {},
+    "82": {
+      "62": [
+        "42-62-82-winning-set.json",
+        "42-62-66-winning-set.json",
+        "42-46-82-winning-set.json"
+      ]
+    },
+    "86": {},
+    "88": {
+      "26": [
+        "transposed from 26 -> 88"
+      ]
+    },
+    "92": {},
+    "94": {},
+    "98": {},
+    "102": {},
+    "104": {},
+    "108": {},
+    "110": {},
+    "114": {
+      "59": [
+        "advance-o16-o16_scan3.jsonl"
+      ]
+    },
+    "118": {},
+    "120": {},
+    "124": {},
+    "130": {},
+    "134": {},
+    "136": {},
+    "140": {
+      "13": [
+        "overmonoid projection",
+        "pinned P union",
+        "42-column-13.json"
+      ]
+    },
+    "146": {},
+    "150": {},
+    "152": {},
+    "156": {
+      "21": [
+        "42-column-21.json"
+      ]
+    },
+    "162": {},
+    "166": {},
+    "172": {},
+    "178": {},
+    "182": {},
+    "188": {},
+    "194": {},
+    "198": {},
+    "204": {},
+    "214": {},
+    "220": {},
+    "230": {},
+    "236": {},
+    "246": {},
+    "262": {},
+    "278": {}
+  }
+}

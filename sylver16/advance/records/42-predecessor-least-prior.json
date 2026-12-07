@@ -1,0 +1,64 @@
+[
+  {
+    "key": [
+      16,
+      36,
+      38,
+      42
+    ],
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false,
+    "scan_N": false
+  },
+  {
+    "key": [
+      16,
+      38,
+      42,
+      50
+    ],
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false,
+    "scan_N": false
+  },
+  {
+    "key": [
+      16,
+      38,
+      50
+    ],
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false,
+    "scan_N": false
+  },
+  {
+    "key": [
+      16,
+      42,
+      50
+    ],
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false,
+    "scan_N": false
+  },
+  {
+    "key": [
+      16,
+      38,
+      42
+    ],
+    "indexed_P": false,
+    "cache": null,
+    "frozen": null,
+    "scan_P": false,
+    "scan_N": false
+  }
+]

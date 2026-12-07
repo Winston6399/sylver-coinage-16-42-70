@@ -1,0 +1,182 @@
+{
+  "structural": {
+    "bases": 41,
+    "gluings": 2536,
+    "safe_moves_checked": 163996
+  },
+  "game": [
+    {
+      "q": 5,
+      "root": "N",
+      "tests": [
+        22,
+        27
+      ],
+      "labels": [
+        "N",
+        "N"
+      ],
+      "e_winners": [
+        17,
+        18,
+        24
+      ]
+    },
+    {
+      "q": 7,
+      "root": "N",
+      "tests": [
+        26,
+        33
+      ],
+      "labels": [
+        "N",
+        "N"
+      ],
+      "e_winners": [
+        6
+      ]
+    },
+    {
+      "q": 9,
+      "root": "N",
+      "tests": [
+        30,
+        39
+      ],
+      "labels": [
+        "N",
+        "N"
+      ],
+      "e_winners": [
+        6,
+        10
+      ]
+    },
+    {
+      "q": 11,
+      "root": "N",
+      "tests": [
+        34,
+        45
+      ],
+      "labels": [
+        "N",
+        "N"
+      ],
+      "e_winners": [
+        23,
+        24,
+        37,
+        41
+      ]
+    },
+    {
+      "q": 13,
+      "root": "N",
+      "tests": [
+        38,
+        51
+      ],
+      "labels": [
+        "N",
+        "N"
+      ],
+      "e_winners": []
+    },
+    {
+      "q": 15,
+      "root": "N",
+      "tests": [
+        42,
+        57
+      ],
+      "labels": [
+        "N",
+        "P"
+      ],
+      "e_winners": [
+        34,
+        57
+      ]
+    },
+    {
+      "q": 17,
+      "root": "N",
+      "tests": [
+        46,
+        63
+      ],
+      "labels": [
+        "N",
+        "N"
+      ],
+      "e_winners": [
+        5,
+        6
+      ]
+    },
+    {
+      "q": 19,
+      "root": "N",
+      "tests": [
+        50,
+        69
+      ],
+      "labels": [
+        "N",
+        "N"
+      ],
+      "e_winners": [
+        31
+      ]
+    },
+    {
+      "q": 21,
+      "root": "N",
+      "tests": [
+        54,
+        75
+      ],
+      "labels": [
+        "N",
+        "N"
+      ],
+      "e_winners": [
+        33,
+        59,
+        71
+      ]
+    },
+    {
+      "q": 23,
+      "root": "N",
+      "tests": [
+        58,
+        81
+      ],
+      "labels": [
+        "N",
+        "N"
+      ],
+      "e_winners": [
+        11
+      ]
+    },
+    {
+      "q": 25,
+      "root": "N",
+      "tests": [
+        62,
+        87
+      ],
+      "labels": [
+        "N",
+        "N"
+      ],
+      "e_winners": [
+        29
+      ]
+    }
+  ]
+}

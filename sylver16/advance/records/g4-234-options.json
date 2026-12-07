@@ -1,0 +1,1 @@
+[{"coins": [16, 20, 28, 234], "winning_odd": [5217], "winning_even": [], "unknown_even": [12, 222, 246], "unknown_odd_through_limit": [], "checked_through": 5475, "odd_cutoff": 5475, "odd_reason": "restoration", "complete": false}]

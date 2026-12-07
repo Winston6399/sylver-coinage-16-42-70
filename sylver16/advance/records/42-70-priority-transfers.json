@@ -1,0 +1,29 @@
+{
+  "distinct_public_P": 20479,
+  "positions": {
+    "16,42": {
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_P": false,
+      "direct_wins": []
+    },
+    "16,70": {
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_P": false,
+      "direct_wins": []
+    },
+    "16,42,70": {
+      "cache": null,
+      "frozen": null,
+      "scan_P": false,
+      "scan_N": false,
+      "public_P": false,
+      "direct_wins": []
+    }
+  }
+}

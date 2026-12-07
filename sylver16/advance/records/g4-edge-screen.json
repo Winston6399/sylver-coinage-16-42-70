@@ -1,0 +1,616 @@
+{
+  "90": {
+    "frobenius_half": 57,
+    "nonrestoring_P": [
+      57
+    ],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": false
+  },
+  "94": {
+    "frobenius_half": 59,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "98": {
+    "frobenius_half": 61,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [
+      45
+    ],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "102": {
+    "frobenius_half": 63,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "106": {
+    "frobenius_half": 65,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "110": {
+    "frobenius_half": 67,
+    "nonrestoring_P": [
+      57
+    ],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": false
+  },
+  "114": {
+    "frobenius_half": 69,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "118": {
+    "frobenius_half": 71,
+    "nonrestoring_P": [
+      61
+    ],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": false
+  },
+  "122": {
+    "frobenius_half": 73,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "126": {
+    "frobenius_half": 75,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "130": {
+    "frobenius_half": 77,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "134": {
+    "frobenius_half": 79,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "138": {
+    "frobenius_half": 81,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [
+      57
+    ],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "142": {
+    "frobenius_half": 83,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "146": {
+    "frobenius_half": 85,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "150": {
+    "frobenius_half": 87,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "154": {
+    "frobenius_half": 89,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [
+      73
+    ],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "158": {
+    "frobenius_half": 91,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "162": {
+    "frobenius_half": 93,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "166": {
+    "frobenius_half": 95,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "170": {
+    "frobenius_half": 97,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "174": {
+    "frobenius_half": 99,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "178": {
+    "frobenius_half": 101,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "182": {
+    "frobenius_half": 103,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "186": {
+    "frobenius_half": 105,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "190": {
+    "frobenius_half": 107,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "194": {
+    "frobenius_half": 109,
+    "nonrestoring_P": [
+      91
+    ],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": false
+  },
+  "198": {
+    "frobenius_half": 111,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "202": {
+    "frobenius_half": 113,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "206": {
+    "frobenius_half": 115,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "210": {
+    "frobenius_half": 117,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "214": {
+    "frobenius_half": 119,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "218": {
+    "frobenius_half": 121,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12
+    ],
+    "proves_N": true
+  },
+  "222": {
+    "frobenius_half": 123,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12
+    ],
+    "proves_N": true
+  },
+  "226": {
+    "frobenius_half": 125,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "230": {
+    "frobenius_half": 127,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12
+    ],
+    "proves_N": true
+  },
+  "234": {
+    "frobenius_half": 129,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12
+    ],
+    "proves_N": true
+  },
+  "238": {
+    "frobenius_half": 131,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12
+    ],
+    "proves_N": true
+  },
+  "242": {
+    "frobenius_half": 133,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12
+    ],
+    "proves_N": true
+  },
+  "246": {
+    "frobenius_half": 135,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [],
+    "restoring_unknown": [],
+    "proves_N": true
+  },
+  "250": {
+    "frobenius_half": 137,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      254,
+      274
+    ],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12
+    ],
+    "proves_N": false
+  },
+  "254": {
+    "frobenius_half": 139,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      262,
+      278
+    ],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12,
+      246,
+      250
+    ],
+    "proves_N": false
+  },
+  "258": {
+    "frobenius_half": 141,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [],
+    "restoring_P": [
+      117
+    ],
+    "restoring_unknown": [
+      12,
+      242
+    ],
+    "proves_N": true
+  },
+  "262": {
+    "frobenius_half": 143,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      250,
+      266,
+      270,
+      286
+    ],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12,
+      242,
+      254
+    ],
+    "proves_N": false
+  },
+  "266": {
+    "frobenius_half": 145,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      254,
+      270,
+      274,
+      290
+    ],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12,
+      250
+    ],
+    "proves_N": false
+  },
+  "270": {
+    "frobenius_half": 147,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      278,
+      294
+    ],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12,
+      242,
+      246,
+      250,
+      254,
+      262
+    ],
+    "proves_N": false
+  },
+  "274": {
+    "frobenius_half": 149,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      262,
+      278,
+      282,
+      298
+    ],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12,
+      242,
+      250,
+      254,
+      270
+    ],
+    "proves_N": false
+  },
+  "278": {
+    "frobenius_half": 151,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      266,
+      282,
+      286,
+      302
+    ],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12,
+      242,
+      250,
+      254,
+      262,
+      270
+    ],
+    "proves_N": false
+  },
+  "282": {
+    "frobenius_half": 153,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      270,
+      286,
+      290
+    ],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12,
+      242,
+      250,
+      254,
+      262,
+      266,
+      274
+    ],
+    "proves_N": false
+  },
+  "286": {
+    "frobenius_half": 155,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      274,
+      310
+    ],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12,
+      242,
+      250,
+      254,
+      262,
+      266,
+      270,
+      278
+    ],
+    "proves_N": false
+  },
+  "290": {
+    "frobenius_half": 157,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      278,
+      294,
+      298,
+      314
+    ],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12,
+      242,
+      250,
+      254,
+      262,
+      266,
+      270,
+      274,
+      282
+    ],
+    "proves_N": false
+  },
+  "294": {
+    "frobenius_half": 159,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      302,
+      318
+    ],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12,
+      242,
+      250,
+      254,
+      262,
+      266,
+      270,
+      274,
+      278,
+      286,
+      290
+    ],
+    "proves_N": false
+  },
+  "298": {
+    "frobenius_half": 161,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      286,
+      302,
+      306,
+      322
+    ],
+    "restoring_P": [],
+    "restoring_unknown": [
+      12,
+      242,
+      250,
+      254,
+      262,
+      266,
+      270,
+      274,
+      278,
+      282,
+      290
+    ],
+    "proves_N": false
+  },
+  "302": {
+    "frobenius_half": 163,
+    "nonrestoring_P": [],
+    "nonrestoring_unknown": [
+      290,
+      306
+    ],
+    "restoring_P": [
+      149
+    ],
+    "restoring_unknown": [
+      12,
+      242,
+      250,
+      254,
+      262,
+      266,
+      270,
+      274,
+      278,
+      282,
+      286,
+      294
+    ],
+    "proves_N": true
+  }
+}

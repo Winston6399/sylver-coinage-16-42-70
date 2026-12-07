@@ -1,0 +1,106 @@
+[
+  {
+    "second": 78,
+    "fourth": 22,
+    "half": 9047008077084414,
+    "halves": 764,
+    "states": 813582,
+    "bytes": 25107976,
+    "through": 179,
+    "least_odd_win": 73,
+    "seconds": 12.12,
+    "odd_wins": [
+      73,
+      145
+    ],
+    "odd_cutoff": 179,
+    "complete_odd": true
+  },
+  {
+    "second": 122,
+    "fourth": 22,
+    "half": 298544571379807998,
+    "halves": 852,
+    "states": 1087211,
+    "bytes": 34907201,
+    "through": 221,
+    "least_odd_win": 105,
+    "seconds": 20.25,
+    "odd_wins": [
+      105,
+      195
+    ],
+    "odd_cutoff": 221,
+    "complete_odd": true
+  },
+  {
+    "second": 138,
+    "fourth": 22,
+    "half": 2604387580593501950,
+    "halves": 856,
+    "states": 1102759,
+    "bytes": 36232420,
+    "through": 197,
+    "least_odd_win": 75,
+    "seconds": 19.92,
+    "odd_wins": [
+      75
+    ],
+    "odd_cutoff": 197,
+    "complete_odd": true
+  },
+  {
+    "second": 70,
+    "fourth": 26,
+    "half": 4774469070778982142,
+    "halves": 1377,
+    "states": 2879955,
+    "bytes": 94937527,
+    "through": 267,
+    "least_odd_win": 143,
+    "seconds": 64.54,
+    "odd_wins": [
+      143,
+      145,
+      153,
+      199
+    ],
+    "odd_cutoff": 267,
+    "complete_odd": true
+  },
+  {
+    "second": 102,
+    "fourth": 26,
+    "half": 1185366098618643046142,
+    "halves": 1717,
+    "states": 4648351,
+    "bytes": 162011732,
+    "through": 219,
+    "least_odd_win": 79,
+    "seconds": 180.02,
+    "odd_wins": [
+      79,
+      133
+    ],
+    "odd_cutoff": 219,
+    "complete_odd": true
+  },
+  {
+    "second": 166,
+    "fourth": 26,
+    "half": 39112450626717598277374,
+    "halves": 1824,
+    "states": 5483598,
+    "bytes": 197117216,
+    "through": 275,
+    "least_odd_win": 125,
+    "seconds": 224.64,
+    "odd_wins": [
+      125,
+      187,
+      197
+    ],
+    "odd_cutoff": 275,
+    "complete_odd": true
+  }
+]

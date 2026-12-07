@@ -1,0 +1,19 @@
+{
+  "half": 148152762295545429758,
+  "generators": [
+    8,
+    21,
+    31,
+    33
+  ],
+  "seed_through": 513,
+  "ideals": 34210,
+  "radius": 67,
+  "proper_children": 34,
+  "child_tail_start": 537,
+  "child_period": 180,
+  "first_odd": 753,
+  "last_computed": 753,
+  "distinct_row_values": 173,
+  "extension_sha256": "d49d286e7dc3ef84738aae3edfb053813debe301c2b3ba0a58e59dd3e2c1c100"
+}

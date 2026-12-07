@@ -1,0 +1,94 @@
+{
+  "root": 592611266014334615294,
+  "outcome": "P",
+  "through": 403,
+  "overmonoids": 5127,
+  "normalized_states": 30478816,
+  "all_labels": {
+    "N": 5007,
+    "P": 74,
+    "?": 46
+  },
+  "proof_labels": {
+    "N": 114,
+    "P": 12
+  },
+  "even_replies": {
+    "2": 3,
+    "4": 6,
+    "6": 7,
+    "8": 17,
+    "10": 9,
+    "12": 14,
+    "14": 9,
+    "18": 5,
+    "20": 34,
+    "22": 15,
+    "24": 45,
+    "26": 11,
+    "28": 38,
+    "30": 21,
+    "34": 45,
+    "36": 27,
+    "38": 28,
+    "42": 39,
+    "44": 21,
+    "46": 49,
+    "50": 11,
+    "52": 229,
+    "58": 93,
+    "62": 351,
+    "66": 201,
+    "68": 25,
+    "74": 67,
+    "78": 331,
+    "82": 69,
+    "84": 37,
+    "90": 83,
+    "98": 37,
+    "106": 51,
+    "122": 55,
+    "138": 167
+  },
+  "winning_even": [],
+  "unclassified_even": [],
+  "no_winning_odd": true,
+  "periodic_halves_used": {
+    "14": {
+      "status": "period",
+      "start": 19,
+      "end": 27,
+      "period": 4,
+      "states": 18,
+      "halves": 5,
+      "odd_wins": []
+    },
+    "174": {
+      "status": "period",
+      "start": 45,
+      "end": 85,
+      "period": 20,
+      "states": 69,
+      "halves": 11,
+      "odd_wins": []
+    },
+    "206": {
+      "status": "period",
+      "start": 47,
+      "end": 55,
+      "period": 4,
+      "states": 50,
+      "halves": 8,
+      "odd_wins": []
+    },
+    "2734": {
+      "status": "period",
+      "start": 89,
+      "end": 329,
+      "period": 120,
+      "states": 156,
+      "halves": 17,
+      "odd_wins": []
+    }
+  }
+}
