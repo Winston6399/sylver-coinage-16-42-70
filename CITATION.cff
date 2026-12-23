@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the preprint below when using these results or computational certificates."
+title: "The replies 42 and 70 after the opening 16 in Sylver Coinage"
+authors:
+  - family-names: Zhang
+    given-names: Shifan
+date-released: "2026-12-07"
+repository-code: "https://github.com/Winston6399/sylver-coinage-16-42-70"
+preferred-citation:
+  type: unpublished
+  title: "The replies 42 and 70 after the opening 16 in Sylver Coinage"
+  authors:
+    - family-names: Zhang
+      given-names: Shifan
+  year: 2026
+  notes: "Preprint dated 6 December 2026."
+  url: "https://github.com/Winston6399/sylver-coinage-16-42-70/blob/f52080c1b68e85e092f3793c4f7620bc1eb8da69/paper/preprint.pdf"
